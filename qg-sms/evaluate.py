@@ -14,11 +14,11 @@ from typing import List, Dict, Any, Optional
 
 
 def load_json(path) :
-    with open(path, "r") as fin :
+    with open(path, "r", encoding = "utf-8") as fin :
         obj = json.load(fin)
     return obj
 def dump_json(obj, path) :
-    with open(path, "w") as fout :
+    with open(path, "w", encoding = "utf-8") as fout :
         json.dump(obj, fout, indent = 2)
 
 
@@ -113,7 +113,8 @@ def get_modules(eval_step) :
 
     configs = load_json(os.path.join("config", eval_step + ".json"))
     def get_module(config : dict, eval_step) :
-        with open(os.path.join("prompts", config["prompt"]), "r") as fin :
+        # explicit UTF-8: the Step 2 prompt has curly quotes, which crash Windows' default cp1252 decoding
+        with open(os.path.join("prompts", config["prompt"]), "r", encoding = "utf-8") as fin :
             prompt = fin.read()
         if "Step3" in eval_step:
             return {
@@ -147,6 +148,8 @@ def openai_completion(
 
 
             return ("" if "content" not in choice.message else choice.message.content), choice.finish_reason
+        except (openai.error.AuthenticationError, openai.error.PermissionError) :
+            raise  # a missing or rejected key never succeeds on retry: fail instead of looping forever
         except openai.error.OpenAIError as e :
             logging.warning(f"OpenAIError: {e}.")
             if "Please reduce" in str(e) :
@@ -319,6 +322,7 @@ def simulate(instance, modules, eval_step) :
 
 
 def set_api(args) :
+    # Also run as each Pool's initializer: spawned workers (Windows, macOS) don't inherit settings made at runtime.
     if args.api_type is not None :
         openai.api_type = args.api_type
     if args.api_version is not None :
@@ -362,7 +366,7 @@ def main():
     logging.info(f"Number of unique learning material: {len(all_Ls)}")
     
     modules = get_modules("Step1_ProfileGeneration")
-    with multiprocessing.Pool(args.num_procs) as p :
+    with multiprocessing.Pool(args.num_procs, initializer = set_api, initargs = (args,)) as p :
         _simulate = functools.partial(simulate, modules = modules, eval_step = "Step1_ProfileGeneration")
         all_Ls = list(
             tqdm.tqdm(
@@ -416,7 +420,7 @@ def main():
         pair['formatted_student_list'] = format_student_profiles(student_list)
         
     modules = get_modules("Step2_PerformancePrediction")
-    with multiprocessing.Pool(args.num_procs) as p :
+    with multiprocessing.Pool(args.num_procs, initializer = set_api, initargs = (args,)) as p :
         _simulate = functools.partial(simulate, modules = modules, eval_step = "Step2_PerformancePrediction")
         pair_dataset = list(
             tqdm.tqdm(
@@ -455,7 +459,7 @@ def main():
         pair['common_student_answers_swapped'] = format_student_ans_3(find_dict_by_id('l_id', l_id, all_Ls)['student_list'], pair['student_ans_list_both'],  True)
        
     modules = get_modules("Step3_Evaluation")
-    with multiprocessing.Pool(args.num_procs) as p :
+    with multiprocessing.Pool(args.num_procs, initializer = set_api, initargs = (args,)) as p :
         _annotate = functools.partial(annotate, modules = modules)
         pair_dataset = list(
             tqdm.tqdm(
@@ -486,9 +490,9 @@ def main():
             correct_both += ((output_False == label) and (output_True == label))
             equal += (output_True == output_False)
 
-            label = instance["label"]
-            output_False = int(output_False) if output_False in ("0", "1") else 0
-            output_True = int(output_True) if output_True in ("0", "1") else 0
+            label = int(instance["label"])  # preprocess.py writes "1"/"2"; hand-made files may use 1/2
+            output_False = int(output_False) if output_False in ("1", "2") else 0  # 0 = no parseable answer
+            output_True = int(output_True) if output_True in ("1", "2") else 0
             kappa_y1_False.append(output_False)
             kappa_y1_True.append(output_True)
             kappa_y2.append(label)
