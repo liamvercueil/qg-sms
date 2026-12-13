@@ -1,0 +1,1800 @@
+[
+  {
+    "test_id": "8-32",
+    "l_id": "6_12",
+    "learning_mat": "## Cartesian product\nThe Cartesian product operation takes an ordered list of sets and returns a set of tuples.\n\n## Subset\nIf A and B are two sets, and every element of set A is also an element of set B, then A is called a subset of B",
+    "question_1": "If A \u00d7 B = {(p, x), (p, y), (q, x), (q, y)}, then A = _____and B = ______.\nA) A = {p, q} and B = {x, y}\nB) A = {p, q, x} and B = { y}\nC) A = {p} and B = {q, x, y}\nD) A ={x, y} and B = {p, q}",
+    "question_2": "If A = {1,2}, B = {a,b}, C = {1,2,3}, and D = {a,b,c}, then B \u2286 B x B =_________.\nA) True\nB) False",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.0668,
+    "value_2": 0.2466,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "175-11",
+    "l_id": "9_76",
+    "learning_mat": "## union\nThe union of two sets is a set containing all elements that are in A or in B (possibly both).\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs will output the ids of the directors who have directed any comedy or action movies?\n\nA: ${\\pi_{id}(Director\\bowtie (\\sigma_{major genre=' comedy'\\vee major genre=' action'}(Movie))) }$\nB: ${\\pi_{id}(Director\\bowtie (\\sigma_{major genre=' comedy'}(Movie)\\cup\\sigma_{major genre=' action'}(Movie))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "question_2": "If A = {2, 3, 4, 5}, B = {4, 5, 6, 7}, C = {6, 7, 8, 9}, D = {8, 9, 10, 11}, then (A \u222a B) \u222a C=_________.\nA) {2, 4, 5, 9, 10, 11, 8}\nB) {2, 3, 4, 5, 6, 7, 8, 9}\nC) {1, 4, 9, 7,8,11,10}\nD) {4, 5,7,8,9,10,11}",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.2919,
+    "value_2": 0.1174,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "11-176",
+    "l_id": "9_76",
+    "learning_mat": "## union\nThe union of two sets is a set containing all elements that are in A or in B (possibly both).\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "If A = {2, 3, 4, 5}, B = {4, 5, 6, 7}, C = {6, 7, 8, 9}, D = {8, 9, 10, 11}, then (A \u222a B) \u222a C=_________.\nA) {2, 4, 5, 9, 10, 11, 8}\nB) {2, 3, 4, 5, 6, 7, 8, 9}\nC) {1, 4, 9, 7,8,11,10}\nD) {4, 5,7,8,9,10,11}",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the ids of the directors who have directed any comedy or action movies?\n\nA: ${\\pi_{id}(Director\\bowtie (\\sigma_{major genre=' comedy'}(Movie)\\cup\\sigma_{major genre=' action'}(Movie))) }$\nB: ${\\pi_{id} (\\sigma_{major genre=' comedy'}(Director\\bowtie Movie))\\cup\\pi_{id}(\\sigma_{major genre=' action'}(Director\\bowtie Movie)) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1174,
+    "value_2": 0.3967,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "19-153",
+    "l_id": "6_13",
+    "learning_mat": "## Cartesian product\nThe Cartesian product operation takes an ordered list of sets and returns a set of tuples.\n\n## Tuple\nA tuple is an ordered list of n elements.",
+    "question_1": "If S = {1,2} and T = {1,2,3}, then S x S =_______.\nA) {1, 2, 3}\nB) {(1,1), (1,2), (2,1), (2,2)}\nC) {1, 2}",
+    "question_2": "How many rows will be in the result for the following relational algebra expression?\n${Course\\times Enrol}$\nA) 28\nB) 12\nC) 7\nD) 4",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.0842,
+    "value_2": 0.2591,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "24-27",
+    "l_id": "10_11",
+    "learning_mat": "## Intersection\nThe intersection of two given sets is the set that contains all the elements that are common to both sets.\n\n## Difference\nThe difference of two sets A and B is defined as the lists of all the elements that are in set A but that are not present in set B.",
+    "question_1": "The shaded area of the figure is best described by _________\nA) A \u2229 B\nB) A U B\nC) A\nD) B",
+    "question_2": "The shaded area of the figure is best described by\nA) A U C  \u2013  B\nB) B \u2013 A \u2013 C\nC) (A \u2229 C) \u2229 B\nD) (AUC) \u2013 (B \u2229 A) \u2013 (B \u2229C)",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1577,
+    "value_2": 0.3146,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "24-173",
+    "l_id": "10_76",
+    "learning_mat": "## Intersection\nThe intersection of two given sets is the set that contains all the elements that are common to both sets.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "The shaded area of the figure is best described by _________\nA) A \u2229 B\nB) A U B\nC) A\nD) B",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs will give you the ids of the directors who have directed both comedy movies and action movies?\n\nA: ${\\pi_{id}(Director\\bowtie(\\sigma_{major genre=' comedy'}(Movie)\\cap\\sigma_{major genre=' action'}(Movie)) )}$\nB: ${\\pi_{id}(\\sigma_{major genre=' comedy'}(Director\\bowtie Movie))\\cap\\pi_{id}(\\sigma_{major genre=' action'}(Director\\bowtie Movie)) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1577,
+    "value_2": 0.3227,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "24-174",
+    "l_id": "10_76",
+    "learning_mat": "## Intersection\nThe intersection of two given sets is the set that contains all the elements that are common to both sets.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "The shaded area of the figure is best described by _________\nA) A \u2229 B\nB) A U B\nC) A\nD) B",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs will give you the ids of the directors who have directed both comedy movies and action movies?\n\nA: ${\\pi_{id}(Director\\bowtie (\\sigma_{major genre=' comedy'\\wedge major genre=' action'}(Movie))) }$\nB: ${\\pi_{id}(Director\\bowtie (\\sigma_{major genre=' comedy'}(Movie)\\cap\\sigma_{major genre=' action'}(Movie))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1577,
+    "value_2": 0.4214,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "34-153",
+    "l_id": "6_12",
+    "learning_mat": "## Cartesian product\nThe Cartesian product operation takes an ordered list of sets and returns a set of tuples.\n\n## Subset\nIf A and B are two sets, and every element of set A is also an element of set B, then A is called a subset of B",
+    "question_1": "If A = {1,2}, B = {a,b}, C = {1,2,3}, and D = {a,b,c}, then A x A \u2286 A x C =__________.\nA) True\nB) False",
+    "question_2": "How many rows will be in the result for the following relational algebra expression?\n${Course\\times Enrol}$\nA) 28\nB) 12\nC) 7\nD) 4",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.0907,
+    "value_2": 0.2591,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "48-42",
+    "l_id": "18_27",
+    "learning_mat": "## Superkey\nA superkey SK of R is a subset of attributes of R.\n\n## Candidate key\nA candidate key is a combination of attributes that can be uniquely used to identify a database record without referring to any other data.",
+    "question_1": "If {a,b} is a candidate key in R(a,b,c), then___________.\nA) {a,b,c} must be a candidate key\nB) {a,b,c} must be a superkey\nC) {a} must be a superkey",
+    "question_2": "Which one of the following is a set of one or more attributes taken collectively to uniquely identify a tuple?\nA) Domain\nB) Subkey\nC) Superkey\nD) Foreign key",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3463,
+    "value_2": 0.1868,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "77-64",
+    "l_id": "29_40",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## EXCEPT\nThe SQL EXCEPT clause/operator is used to combine two SELECT statements and returns rows from the first SELECT statement that are not returned by the second SELECT statement. This means EXCEPT returns only rows, which are not available in the second SELECT statement",
+    "question_1": "How many rows will be in the result for the following Select statement?\nSELECT CourseNo\nFROM Study\nWHERE StudentID=102\nEXCEPT\nSELECT CourseNo\nFROM Study\nWHERE StudentID=103;\nA) 4\nB) 3\nC) 2\nD) 1",
+    "question_2": "What will be the output of the following query?\nSELECT COUNT(*)\nFROM person;\nA) Show all rows and columns of table \u201cperson\u201d\nB) Show the number of rows of table \u201cperson\u201d\nC) Show the number of columns of table \u201cperson\u201d",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.339,
+    "value_2": 0.166,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "84-64",
+    "l_id": "29_44",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## EXISTS\nThe EXISTS condition in SQL is used to check whether the result of a correlated nested query is empty (contains no tuples) or not. The result of EXISTS is a boolean value True or False. It can be used in a SELECT, UPDATE, INSERT or DELETE statement.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course c\nWHERE EXISTS (SELECT *\nFROM Enrol e\nWHERE c.CourseNo=e.CourseNo);\nA) 11\nB) 7\nC) 4\nD) 3",
+    "question_2": "What will be the output of the following query?\nSELECT COUNT(*)\nFROM person;\nA) Show all rows and columns of table \u201cperson\u201d\nB) Show the number of rows of table \u201cperson\u201d\nC) Show the number of columns of table \u201cperson\u201d",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3454,
+    "value_2": 0.166,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "68-77",
+    "l_id": "29_40",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## EXCEPT\nThe SQL EXCEPT clause/operator is used to combine two SELECT statements and returns rows from the first SELECT statement that are not returned by the second SELECT statement. This means EXCEPT returns only rows, which are not available in the second SELECT statement",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT StudentID, Name\nFROM Study;\nA) 6\nB) 4\nC) 2\nD) 0",
+    "question_2": "How many rows will be in the result for the following Select statement?\nSELECT CourseNo\nFROM Study\nWHERE StudentID=102\nEXCEPT\nSELECT CourseNo\nFROM Study\nWHERE StudentID=103;\nA) 4\nB) 3\nC) 2\nD) 1",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1501,
+    "value_2": 0.339,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "68-84",
+    "l_id": "29_44",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## EXISTS\nThe EXISTS condition in SQL is used to check whether the result of a correlated nested query is empty (contains no tuples) or not. The result of EXISTS is a boolean value True or False. It can be used in a SELECT, UPDATE, INSERT or DELETE statement.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT StudentID, Name\nFROM Study;\nA) 6\nB) 4\nC) 2\nD) 0",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course c\nWHERE EXISTS (SELECT *\nFROM Enrol e\nWHERE c.CourseNo=e.CourseNo);\nA) 11\nB) 7\nC) 4\nD) 3",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1501,
+    "value_2": 0.3454,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "77-69",
+    "l_id": "29_40",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## EXCEPT\nThe SQL EXCEPT clause/operator is used to combine two SELECT statements and returns rows from the first SELECT statement that are not returned by the second SELECT statement. This means EXCEPT returns only rows, which are not available in the second SELECT statement",
+    "question_1": "How many rows will be in the result for the following Select statement?\nSELECT CourseNo\nFROM Study\nWHERE StudentID=102\nEXCEPT\nSELECT CourseNo\nFROM Study\nWHERE StudentID=103;\nA) 4\nB) 3\nC) 2\nD) 1",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Study\nWHERE Name = 'Tom';\nA) 3\nB) 2\nC) 1\nD) 0",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.339,
+    "value_2": 0.0803,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "79-69",
+    "l_id": "29_41",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Inner Join\nInner Join is tuples are included in the result only if there is at least one matching in both relations.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course INNER JOIN Enrol ON Course.CourseNo=Enrol.CourseNo;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Study\nWHERE Name = 'Tom';\nA) 3\nB) 2\nC) 1\nD) 0",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.2551,
+    "value_2": 0.0803,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "69-80",
+    "l_id": "29_42",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Natural Join\nA natural join retains all the data of the two tables for only the matched rows, without duplication.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Study\nWHERE Name = 'Tom';\nA) 3\nB) 2\nC) 1\nD) 0",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course NATURAL JOIN Enrol;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.0803,
+    "value_2": 0.2923,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "69-84",
+    "l_id": "29_44",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## EXISTS\nThe EXISTS condition in SQL is used to check whether the result of a correlated nested query is empty (contains no tuples) or not. The result of EXISTS is a boolean value True or False. It can be used in a SELECT, UPDATE, INSERT or DELETE statement.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Study\nWHERE Name = 'Tom';\nA) 3\nB) 2\nC) 1\nD) 0",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course c\nWHERE EXISTS (SELECT *\nFROM Enrol e\nWHERE c.CourseNo=e.CourseNo);\nA) 11\nB) 7\nC) 4\nD) 3",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.0803,
+    "value_2": 0.3454,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "85-69",
+    "l_id": "29_32",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Query\nA query is a request for data or information from a database table or combination of tables.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Enrol e\nWHERE e.CourseNo IN (SELECT c.CourseNo\nFROM Course c\nWHERE CourseName = \u2018Relational Databases\u2019);\nA) 7\nB) 3\nC) 2\nD) 1",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Study\nWHERE Name = 'Tom';\nA) 3\nB) 2\nC) 1\nD) 0",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.2781,
+    "value_2": 0.0803,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "70-76",
+    "l_id": "9_29",
+    "learning_mat": "## union\nThe union of two sets is a set containing all elements that are in A or in B (possibly both).\n\n## SELECT\nSQL provides the SELECT statement for retrieving data from a database",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Study\nWHERE lower(Name) = 'tom';\nA) 3\nB) 2\nC) 1\nD) 0",
+    "question_2": "How many rows will be in the result for the following Select statement?\nSELECT StudentID\nFROM Study\nWHERE CourseNo='COMP2400'\nUNION\nSELECT StudentID\nFROM Study\nWHERE CourseNo='STAT2001';\nA) 6\nB) 5\nC) 4\nD) 3",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3566,
+    "value_2": 0.1137,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "83-70",
+    "l_id": "29_44",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## EXISTS\nThe EXISTS condition in SQL is used to check whether the result of a correlated nested query is empty (contains no tuples) or not. The result of EXISTS is a boolean value True or False. It can be used in a SELECT, UPDATE, INSERT or DELETE statement.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Enrol e\nWHERE EXISTS (SELECT *\nFROM Course c\nWHERE c.CourseNo=e.CourseNo);\nA) 11\nB) 8\nC) 7\nD) 4",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Study\nWHERE lower(Name) = 'tom';\nA) 3\nB) 2\nC) 1\nD) 0",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1673,
+    "value_2": 0.3566,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "76-78",
+    "l_id": "9_29",
+    "learning_mat": "## union\nThe union of two sets is a set containing all elements that are in A or in B (possibly both).\n\n## SELECT\nSQL provides the SELECT statement for retrieving data from a database",
+    "question_1": "How many rows will be in the result for the following Select statement?\nSELECT StudentID\nFROM Study\nWHERE CourseNo='COMP2400'\nUNION\nSELECT StudentID\nFROM Study\nWHERE CourseNo='STAT2001';\nA) 6\nB) 5\nC) 4\nD) 3",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1137,
+    "value_2": 0.4516,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "77-82",
+    "l_id": "29_40",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## EXCEPT\nThe SQL EXCEPT clause/operator is used to combine two SELECT statements and returns rows from the first SELECT statement that are not returned by the second SELECT statement. This means EXCEPT returns only rows, which are not available in the second SELECT statement",
+    "question_1": "How many rows will be in the result for the following Select statement?\nSELECT CourseNo\nFROM Study\nWHERE StudentID=102\nEXCEPT\nSELECT CourseNo\nFROM Study\nWHERE StudentID=103;\nA) 4\nB) 3\nC) 2\nD) 1",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol\nWHERE Course.CourseNo=Enrol.CourseNo AND Year = 2018;\nA) 12\nB) 9\nC) 7\nD) 3",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.339,
+    "value_2": 0.0848,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "79-78",
+    "l_id": "29_41",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Inner Join\nInner Join is tuples are included in the result only if there is at least one matching in both relations.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course INNER JOIN Enrol ON Course.CourseNo=Enrol.CourseNo;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.2551,
+    "value_2": 0.4516,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "80-78",
+    "l_id": "29_42",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Natural Join\nA natural join retains all the data of the two tables for only the matched rows, without duplication.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course NATURAL JOIN Enrol;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.2923,
+    "value_2": 0.4516,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "81-78",
+    "l_id": "29_43",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Left Join\nA left join retains all rows of the left table regardless of whether there is a row that matches on the right table.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course LEFT JOIN Enrol ON Course.CourseNo=Enrol.CourseNo;\nA) 13\nB) 8\nC) 4\nD) 1",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.2153,
+    "value_2": 0.4516,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "78-83",
+    "l_id": "29_44",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## EXISTS\nThe EXISTS condition in SQL is used to check whether the result of a correlated nested query is empty (contains no tuples) or not. The result of EXISTS is a boolean value True or False. It can be used in a SELECT, UPDATE, INSERT or DELETE statement.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Enrol e\nWHERE EXISTS (SELECT *\nFROM Course c\nWHERE c.CourseNo=e.CourseNo);\nA) 11\nB) 8\nC) 7\nD) 4",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.4516,
+    "value_2": 0.1673,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "85-78",
+    "l_id": "29_32",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Query\nA query is a request for data or information from a database table or combination of tables.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Enrol e\nWHERE e.CourseNo IN (SELECT c.CourseNo\nFROM Course c\nWHERE CourseName = \u2018Relational Databases\u2019);\nA) 7\nB) 3\nC) 2\nD) 1",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.2781,
+    "value_2": 0.4516,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "78-87",
+    "l_id": "29_36",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## GROUP BY\nGROUP BY attribute list groups tuples for each value combination in the attribute list.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "question_2": "Which of the following Select statement correctly list the CourseNo and the corresponding number of students enrolled for all courses in 2019?\nA) SELECT CourseNo, COUNT(*) AS NoOfStudents      FROM Enrol      WHERE Year = 2019      GROUP BY CourseNo;\nB) SELECT CourseNo, COUNT(*) AS NoOfStudents      FROM Enrol   WHERE Year = 2019      GROUP BY StudentID;\nC) SELECT CourseNo, COUNT(*) AS NoOfStudents      FROM Student      WHERE Year = 2019      GROUP BY CourseNo;\nD) SELECT CourseNo, COUNT(*) AS NoOfStudents      FROM Student      WHERE Year = 2019      GROUP BY StudentID;",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.4516,
+    "value_2": 0.2284,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "82-79",
+    "l_id": "29_41",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Inner Join\nInner Join is tuples are included in the result only if there is at least one matching in both relations.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol\nWHERE Course.CourseNo=Enrol.CourseNo AND Year = 2018;\nA) 12\nB) 9\nC) 7\nD) 3",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course INNER JOIN Enrol ON Course.CourseNo=Enrol.CourseNo;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.0848,
+    "value_2": 0.2551,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "82-80",
+    "l_id": "29_42",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Natural Join\nA natural join retains all the data of the two tables for only the matched rows, without duplication.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol\nWHERE Course.CourseNo=Enrol.CourseNo AND Year = 2018;\nA) 12\nB) 9\nC) 7\nD) 3",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course NATURAL JOIN Enrol;\nA) 28\nB) 12\nC) 7\nD) 4",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.0848,
+    "value_2": 0.2923,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "84-82",
+    "l_id": "29_44",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## EXISTS\nThe EXISTS condition in SQL is used to check whether the result of a correlated nested query is empty (contains no tuples) or not. The result of EXISTS is a boolean value True or False. It can be used in a SELECT, UPDATE, INSERT or DELETE statement.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course c\nWHERE EXISTS (SELECT *\nFROM Enrol e\nWHERE c.CourseNo=e.CourseNo);\nA) 11\nB) 7\nC) 4\nD) 3",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol\nWHERE Course.CourseNo=Enrol.CourseNo AND Year = 2018;\nA) 12\nB) 9\nC) 7\nD) 3",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3454,
+    "value_2": 0.0848,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "85-82",
+    "l_id": "29_32",
+    "learning_mat": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Query\nA query is a request for data or information from a database table or combination of tables.",
+    "question_1": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Enrol e\nWHERE e.CourseNo IN (SELECT c.CourseNo\nFROM Course c\nWHERE CourseName = \u2018Relational Databases\u2019);\nA) 7\nB) 3\nC) 2\nD) 1",
+    "question_2": "How many rows will be in the query result for the following Select statement?\nSELECT *\nFROM Course, Enrol\nWHERE Course.CourseNo=Enrol.CourseNo AND Year = 2018;\nA) 12\nB) 9\nC) 7\nD) 3",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.2781,
+    "value_2": 0.0848,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "141-136",
+    "l_id": "71_74_75",
+    "learning_mat": "## Normalisation\nA common approach starts with a universal relation and applies decomposition to create new relations that satisfy certain normal forms (i.e. normalization).\n\n## Boyce-Codd normal form (BCNF)\nBoyce-Codd Normal Form (BCNF) is one of the forms of database normalization. A database table is in BCNF if and only if there are no non-trivial functional dependencies of attributes on anything other than a superset of a candidate key.\n\n## Third normal form (3NF)\nThe third normal form \u2014 or 3NF \u2014 is part of a set of concepts for database normalization that also includes first normal form (1NF) and second normal form (2NF).",
+    "question_1": "Which of the following is correct?\nA) If R is in BCNF, then R must be in 3NF.\nB) If R is in 3NF, then R must be in BCNF.\nC) If R is in BCNF, then R cannot be in 3NF.\nD) If R is in 3NF, then R cannot be in BCNF.",
+    "question_2": "R={A,B,C}, \u03a3={A\u2192 B, B\u2192 C}. Which of the following is correct?\nA) R is in 3NF and R is in BCNF.\nB) R is in 3NF and R is not in BCNF.\nC) R is not in 3NF and R is not in BCNF.\nD) R is not in 3NF and R is in BCNF.",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1712,
+    "value_2": 0.3491,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "147-177",
+    "l_id": "76_78",
+    "learning_mat": "## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.\n\n## Selection\nSelect operation chooses the subset of tuples from the relation that satisfies the given condition mentioned in the syntax of selection. The selection operation is also known as horizontal partitioning since it partitions the table or relation horizontally.",
+    "question_1": "How many rows will be in the result for the following relational algebra expression?\n${\\sigma_{name=' Fran'}(Study)}$\nA) 3\nB) 2\nC) 1\nD) 0",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year} (Movie\\bowtie (Writer\\bowtie (\\sigma_{year born>1980}(Person)))) }$\nB: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1166,
+    "value_2": 0.3531,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "178-147",
+    "l_id": "76_78",
+    "learning_mat": "## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.\n\n## Selection\nSelect operation chooses the subset of tuples from the relation that satisfies the given condition mentioned in the syntax of selection. The selection operation is also known as horizontal partitioning since it partitions the table or relation horizontally.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nB: ${\\pi_{title,production year}(\\pi_{title,production year}(Writer)\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "question_2": "How many rows will be in the result for the following relational algebra expression?\n${\\sigma_{name=' Fran'}(Study)}$\nA) 3\nB) 2\nC) 1\nD) 0",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3586,
+    "value_2": 0.1166,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "154-148",
+    "l_id": "6_76_77",
+    "learning_mat": "## Cartesian product\nThe Cartesian product operation takes an ordered list of sets and returns a set of tuples.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.\n\n## Projection\nchoose certain attributes (i.e., columns).",
+    "question_1": "How many rows will be in the result for the following relational algebra expression?\n${\\pi_{Course.CourseNo,Enrol.StudentID}(Course\\times Enrol)}$\nA) 28\nB) 12\nC) 7\nD) 4",
+    "question_2": "How many rows will be in the result for the following relational algebra expression?\n${\\pi_{CourseNo}(Study)}$\nA) 4\nB) 3\nC) 2\nD) 1",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3167,
+    "value_2": 0.1556,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "177-148",
+    "l_id": "76_77",
+    "learning_mat": "## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.\n\n## Projection\nchoose certain attributes (i.e., columns).",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year} (Movie\\bowtie (Writer\\bowtie (\\sigma_{year born>1980}(Person)))) }$\nB: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "question_2": "How many rows will be in the result for the following relational algebra expression?\n${\\pi_{CourseNo}(Study)}$\nA) 4\nB) 3\nC) 2\nD) 1",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3531,
+    "value_2": 0.1556,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "178-148",
+    "l_id": "76_77",
+    "learning_mat": "## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.\n\n## Projection\nchoose certain attributes (i.e., columns).",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nB: ${\\pi_{title,production year}(\\pi_{title,production year}(Writer)\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "question_2": "How many rows will be in the result for the following relational algebra expression?\n${\\pi_{CourseNo}(Study)}$\nA) 4\nB) 3\nC) 2\nD) 1",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3586,
+    "value_2": 0.1556,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "155-158",
+    "l_id": "33_76_78",
+    "learning_mat": "## Join\nWhen we want to retrieve data from more than one relation, we often need to use join operations.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.\n\n## Selection\nSelect operation chooses the subset of tuples from the relation that satisfies the given condition mentioned in the syntax of selection. The selection operation is also known as horizontal partitioning since it partitions the table or relation horizontally.",
+    "question_1": "How many rows will be in the result for the following relational algebra expression?\n${Course\\bowtie_{Course.CourseNo=Enrol.CourseNo} Enrol}$\nA) 28\nB) 12\nC) 7\nD) 4",
+    "question_2": "How many rows will be in the result for the following relational algebra expression?\n${\\sigma_{Year = 2018}(Course\\bowtie_{Course.CourseNo=Enrol.CourseNo} Enrol)}$\nA) 12\nB) 9\nC) 7\nD) 3",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3478,
+    "value_2": 0.1242,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "156-158",
+    "l_id": "33_76_78",
+    "learning_mat": "## Join\nWhen we want to retrieve data from more than one relation, we often need to use join operations.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.\n\n## Selection\nSelect operation chooses the subset of tuples from the relation that satisfies the given condition mentioned in the syntax of selection. The selection operation is also known as horizontal partitioning since it partitions the table or relation horizontally.",
+    "question_1": "How many rows will be in the result for the following relational algebra expression?\n${Course\\bowtie Enrol}$\nA) 28\nB) 12\nC) 7\nD) 4",
+    "question_2": "How many rows will be in the result for the following relational algebra expression?\n${\\sigma_{Year = 2018}(Course\\bowtie_{Course.CourseNo=Enrol.CourseNo} Enrol)}$\nA) 12\nB) 9\nC) 7\nD) 3",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3304,
+    "value_2": 0.1242,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "157-177",
+    "l_id": "33_76",
+    "learning_mat": "## Join\nWhen we want to retrieve data from more than one relation, we often need to use join operations.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "How many rows will be in the result for the following relational algebra expression?\n${Course\\bowtie Course}$\nA) 16\nB) 12\nC) 8\nD) 4",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year} (Movie\\bowtie (Writer\\bowtie (\\sigma_{year born>1980}(Person)))) }$\nB: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1841,
+    "value_2": 0.3531,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "178-157",
+    "l_id": "33_76",
+    "learning_mat": "## Join\nWhen we want to retrieve data from more than one relation, we often need to use join operations.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nB: ${\\pi_{title,production year}(\\pi_{title,production year}(Writer)\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "question_2": "How many rows will be in the result for the following relational algebra expression?\n${Course\\bowtie Course}$\nA) 16\nB) 12\nC) 8\nD) 4",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3586,
+    "value_2": 0.1841,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "159-158",
+    "l_id": "33_76_78",
+    "learning_mat": "## Join\nWhen we want to retrieve data from more than one relation, we often need to use join operations.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.\n\n## Selection\nSelect operation chooses the subset of tuples from the relation that satisfies the given condition mentioned in the syntax of selection. The selection operation is also known as horizontal partitioning since it partitions the table or relation horizontally.",
+    "question_1": "How many rows will be in the result for the following relational algebra expression?\n${Course\\bowtie_{Course.CourseNo\\neq Enrol.CourseNo} Enrol}$\nA) 28\nB) 21\nC) 12\nD) 7",
+    "question_2": "How many rows will be in the result for the following relational algebra expression?\n${\\sigma_{Year = 2018}(Course\\bowtie_{Course.CourseNo=Enrol.CourseNo} Enrol)}$\nA) 12\nB) 9\nC) 7\nD) 3",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3829,
+    "value_2": 0.1242,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "163-177",
+    "l_id": "68_76",
+    "learning_mat": "## Equivalent\nTwo or more than two sets of functional dependencies are called equivalence if the right-hand side of one set of functional dependency can be determined using the second FD set, similarly, the right-hand side of the second FD set can be determined using the first FD set.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nAre the following two RA expressions equivalent?\n\n${ \\sigma_{title='TheCove'}(\\sigma_{production year=2007}(Movie))}$\n${ \\sigma_{production year=2007}(\\sigma_{title='TheCove'}(Movie))}$\nA) Yes\nB) No",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year} (Movie\\bowtie (Writer\\bowtie (\\sigma_{year born>1980}(Person)))) }$\nB: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1702,
+    "value_2": 0.3531,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "178-163",
+    "l_id": "68_76",
+    "learning_mat": "## Equivalent\nTwo or more than two sets of functional dependencies are called equivalence if the right-hand side of one set of functional dependency can be determined using the second FD set, similarly, the right-hand side of the second FD set can be determined using the first FD set.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nB: ${\\pi_{title,production year}(\\pi_{title,production year}(Writer)\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nAre the following two RA expressions equivalent?\n\n${ \\sigma_{title='TheCove'}(\\sigma_{production year=2007}(Movie))}$\n${ \\sigma_{production year=2007}(\\sigma_{title='TheCove'}(Movie))}$\nA) Yes\nB) No",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3586,
+    "value_2": 0.1702,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "164-177",
+    "l_id": "68_76",
+    "learning_mat": "## Equivalent\nTwo or more than two sets of functional dependencies are called equivalence if the right-hand side of one set of functional dependency can be determined using the second FD set, similarly, the right-hand side of the second FD set can be determined using the first FD set.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nAre the following two RA expressions equivalent?\n\n${\\pi_{title,credits}(Movie\\bowtie Writer)}$\n${ ({\\pi_{title,credits}(Movie))\\bowtie (Writer)}}$\nA) Yes\nB) No",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year} (Movie\\bowtie (Writer\\bowtie (\\sigma_{year born>1980}(Person)))) }$\nB: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1256,
+    "value_2": 0.3531,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "164-178",
+    "l_id": "68_76",
+    "learning_mat": "## Equivalent\nTwo or more than two sets of functional dependencies are called equivalence if the right-hand side of one set of functional dependency can be determined using the second FD set, similarly, the right-hand side of the second FD set can be determined using the first FD set.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nAre the following two RA expressions equivalent?\n\n${\\pi_{title,credits}(Movie\\bowtie Writer)}$\n${ ({\\pi_{title,credits}(Movie))\\bowtie (Writer)}}$\nA) Yes\nB) No",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nB: ${\\pi_{title,production year}(\\pi_{title,production year}(Writer)\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1256,
+    "value_2": 0.3586,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "2"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "165-177",
+    "l_id": "68_76",
+    "learning_mat": "## Equivalent\nTwo or more than two sets of functional dependencies are called equivalence if the right-hand side of one set of functional dependency can be determined using the second FD set, similarly, the right-hand side of the second FD set can be determined using the first FD set.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nAre the following two RA expressions equivalent?\n\n${\\pi_{title}(\\pi_{title,production year}(Movie\\bowtie Writer))}$\n${\\pi_{title,production year} {(\\pi_{title}(Movie\\bowtie Writer))}}$\nA) Yes\nB) No",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year} (Movie\\bowtie (Writer\\bowtie (\\sigma_{year born>1980}(Person)))) }$\nB: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1952,
+    "value_2": 0.3531,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "178-165",
+    "l_id": "68_76",
+    "learning_mat": "## Equivalent\nTwo or more than two sets of functional dependencies are called equivalence if the right-hand side of one set of functional dependency can be determined using the second FD set, similarly, the right-hand side of the second FD set can be determined using the first FD set.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nB: ${\\pi_{title,production year}(\\pi_{title,production year}(Writer)\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nAre the following two RA expressions equivalent?\n\n${\\pi_{title}(\\pi_{title,production year}(Movie\\bowtie Writer))}$\n${\\pi_{title,production year} {(\\pi_{title}(Movie\\bowtie Writer))}}$\nA) Yes\nB) No",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3586,
+    "value_2": 0.1952,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "166-178",
+    "l_id": "68_76",
+    "learning_mat": "## Equivalent\nTwo or more than two sets of functional dependencies are called equivalence if the right-hand side of one set of functional dependency can be determined using the second FD set, similarly, the right-hand side of the second FD set can be determined using the first FD set.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nAre the following two RA expressions equivalent?\n\n${\\pi_{title,production year}(\\sigma_{last name='Cameron'}(Person)\\bowtie Director)}$\n${\\pi_{title,production year}(\\sigma_{last name='Cameron'}(Person)\\bowtie \\pi_{title,production year}Director)}$\nA) Yes\nB) No",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nB: ${\\pi_{title,production year}(\\pi_{title,production year}(Writer)\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.2048,
+    "value_2": 0.3586,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "167-177",
+    "l_id": "68_76",
+    "learning_mat": "## Equivalent\nTwo or more than two sets of functional dependencies are called equivalence if the right-hand side of one set of functional dependency can be determined using the second FD set, similarly, the right-hand side of the second FD set can be determined using the first FD set.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nAre the following two RA expressions equivalent?\n\n${\\sigma_{title=' Jurassic Park' \\wedge\nyear born=1945}(Director\\bowtie Person)}$\n${\\sigma_{title=' Jurassic Park'}(Director)\\bowtie \\sigma_{year born=1945} (Person)}$\nA) Yes\nB) No",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year} (Movie\\bowtie (Writer\\bowtie (\\sigma_{year born>1980}(Person)))) }$\nB: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1451,
+    "value_2": 0.3531,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "167-178",
+    "l_id": "68_76",
+    "learning_mat": "## Equivalent\nTwo or more than two sets of functional dependencies are called equivalence if the right-hand side of one set of functional dependency can be determined using the second FD set, similarly, the right-hand side of the second FD set can be determined using the first FD set.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nAre the following two RA expressions equivalent?\n\n${\\sigma_{title=' Jurassic Park' \\wedge\nyear born=1945}(Director\\bowtie Person)}$\n${\\sigma_{title=' Jurassic Park'}(Director)\\bowtie \\sigma_{year born=1945} (Person)}$\nA) Yes\nB) No",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the titles and production years of the movies which were written by writers born after 1980?\n\nA: ${\\pi_{title,production year}(Writer\\bowtie (\\sigma_{year born>1980}(Person))) }$\nB: ${\\pi_{title,production year}(\\pi_{title,production year}(Writer)\\bowtie (\\sigma_{year born>1980}(Person))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1451,
+    "value_2": 0.3586,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "171-168",
+    "l_id": "33_77_78",
+    "learning_mat": "## Join\nWhen we want to retrieve data from more than one relation, we often need to use join operations.\n\n## Projection\nchoose certain attributes (i.e., columns).\n\n## Selection\nSelect operation chooses the subset of tuples from the relation that satisfies the given condition mentioned in the syntax of selection. The selection operation is also known as horizontal partitioning since it partitions the table or relation horizontally.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs will output the first and last names of the directors who have never written any movies?\n\nA: ${\\pi_{firstname,lastname}(Person \\bowtie (Director\\bowtie _{Director.id \\neq Writer.id}Writer))}$\nB: ${\\pi_{firstname,lastname}(Person \\bowtie (\\pi_{id}(Director)- \\pi_{id}(Writer)))}$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs will output the first and last names of the directors who have directed movies produced in USA?\n\nA: ${\\pi_{firstname,lastname}(\\sigma_{country=' USA'}((Movie\\bowtie Director)\\bowtie Person))}$\nB: ${\\pi_{firstname,lastname}(\\sigma_{country=' USA'}((Movie\\bowtie Person)\\bowtie Director ))}$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.3474,
+    "value_2": 0.0908,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "174-172",
+    "l_id": "10_76",
+    "learning_mat": "## Intersection\nThe intersection of two given sets is the set that contains all the elements that are common to both sets.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs will give you the ids of the directors who have directed both comedy movies and action movies?\n\nA: ${\\pi_{id}(Director\\bowtie (\\sigma_{major genre=' comedy'\\wedge major genre=' action'}(Movie))) }$\nB: ${\\pi_{id}(Director\\bowtie (\\sigma_{major genre=' comedy'}(Movie)\\cap\\sigma_{major genre=' action'}(Movie))) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs will output the ids of the writers who have written movies produced in year 2000 but not in year 2010?\n\nA: ${\\pi_{id}(\\sigma_{productionyear=2000}(Writer)-\\sigma_{productionyear=2010}(Writer))}$\nB: ${\\pi_{id}(\\sigma_{productionyear=2000\\wedge productionyear\\neq 2010}(Writer))}$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 1,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.4214,
+    "value_2": 0.2351,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "172-176",
+    "l_id": "9_76",
+    "learning_mat": "## union\nThe union of two sets is a set containing all elements that are in A or in B (possibly both).\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "question_1": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs will output the ids of the writers who have written movies produced in year 2000 but not in year 2010?\n\nA: ${\\pi_{id}(\\sigma_{productionyear=2000}(Writer)-\\sigma_{productionyear=2010}(Writer))}$\nB: ${\\pi_{id}(\\sigma_{productionyear=2000\\wedge productionyear\\neq 2010}(Writer))}$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "question_2": "Consider the following database schema:\n\nMovie(title, production year, country, run time, major genre)\nprimary key : {title, production year}\n\nPerson(id, first name, last name, year born)\nprimary key : {id}\n\nDirector(id, title, production year)\nprimary key : {title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWriter(id, title, production year, credits)\nprimary key : {id, title, production year}\nforeign keys : [title, production year] \u2286 Movie[title, production year], [id] \u2286 Person[id]\n\nWhich of the following RAs output the ids of the directors who have directed any comedy or action movies?\n\nA: ${\\pi_{id}(Director\\bowtie (\\sigma_{major genre=' comedy'}(Movie)\\cup\\sigma_{major genre=' action'}(Movie))) }$\nB: ${\\pi_{id} (\\sigma_{major genre=' comedy'}(Director\\bowtie Movie))\\cup\\pi_{id}(\\sigma_{major genre=' action'}(Director\\bowtie Movie)) }$\nA) only A\nB) only B\nC) both A and B\nD) neither A nor B",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.2351,
+    "value_2": 0.3967,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "2"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "187-181",
+    "l_id": "82_83",
+    "learning_mat": "## Discretionary access control (DAC)\nBased on the concept of access privileges for giving users such privileges. SQL support DAC; most commercial DBMSs also support DAC.\n\n## GRANT\nGRANT gives privileges to users.",
+    "question_1": "Which of the following is an inherent flaw in Discretionary Access Control (DAC)?\nA) DAC relies only on the identity of a user, leaving room for Trojan Horse attacks.\nB) DAC relies on certificates of a user, leaving room for attackers to use those certificates.\nC) DAC does not rely on the identity of a user, leaving room for Trojan Horse attacks.\nD) DAC does not regulate the role of a user, leaving room for Trojan Horse attacks.",
+    "question_2": "If we wish to grant a privilege to a user and also allow the user to pass the privilege on to other users, which of the following should we append to the appropriate grant command?\nA) With grant privilege\nB) Allow grant privilege\nC) Allow grant option\nD) With grant option",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1007,
+    "value_2": 0.2885,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "192-184",
+    "l_id": "83_86",
+    "learning_mat": "## GRANT\nGRANT gives privileges to users.\n\n## REVOKE\nREVOKE takes away privileges from users.",
+    "question_1": "Assuming that Linda is the owner of the relation Event, after completing the following three actions, which of the following statements is correct?\nStep | By | Action\n1 | Linda| GRANT select TO Amy ON Event WITH GRANT OPTION;\n2 |Amy| GRANT select TO Peter ON Event;\n3 |Linda| REVOKE GRANT OPTION FOR select ON Event FROM Amy CASCADE;\nA) Both Amy and Peter have the select privilege on Event\nB) Amy has the select privilege on Event, but Peter does not have this privilege\nC) Peter has the select privilege on Event, but Amy does not have this privilege\nD) None of Amy and Peter have the select privilege on Event",
+    "question_2": "Which of the following is used to avoid cascading of revoking privileges?\nA) GRANT select ON salary TO Tom no cascade;\nB) REVOKE select ON salary FROM Tom restrict;\nC) GRANT select ON salary TO Tom no restrict;\nD) REVOKE select ON salary FROM Tom cascade;",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.0641,
+    "value_2": 0.3528,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  },
+  {
+    "test_id": "193-184",
+    "l_id": "83_86",
+    "learning_mat": "## GRANT\nGRANT gives privileges to users.\n\n## REVOKE\nREVOKE takes away privileges from users.",
+    "question_1": "Assuming that Linda is the owner of the relation Event, after completing the following three actions, which of the following statements is correct?\nStep | By | Action\n1 | Linda| GRANT select TO Amy, Peter ON Event WITH GRANT OPTION;\n2 |Amy| GRANT select TO Peter ON Event;\n3 |Linda| REVOKE select ON Event FROM Amy CASCADE;\nA) Both Amy and Peter have the select privilege on Event\nB) Amy has the select privilege on Event, but Peter does not have this privilege\nC) Peter has the select privilege on Event, but Amy does not have this privilege\nD) None of Amy and Peter have the select privilege on Event",
+    "question_2": "Which of the following is used to avoid cascading of revoking privileges?\nA) GRANT select ON salary TO Tom no cascade;\nB) REVOKE select ON salary FROM Tom restrict;\nC) GRANT select ON salary TO Tom no restrict;\nD) REVOKE select ON salary FROM Tom cascade;",
+    "label": 2,
+    "requirement": "the question that has high discrimination",
+    "requirement_description": "A question with higher discrimination is more effective at distinguishing between high-performing and low-performing students.",
+    "dimension": "discrimination",
+    "value_1": 0.1266,
+    "value_2": 0.3528,
+    "results": [
+      {
+        "swap = False": {
+          "completion": [
+            "Output (a)",
+            "stop"
+          ],
+          "winner": "1"
+        },
+        "swap = True": {
+          "completion": [
+            "Output (b)",
+            "stop"
+          ],
+          "winner": "1"
+        }
+      }
+    ]
+  }
+]

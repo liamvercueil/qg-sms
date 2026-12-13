@@ -1,0 +1,1244 @@
+[
+  {
+    "l_id": "9_29",
+    "L_full_text": "## union\nThe union of two sets is a set containing all elements that are in A or in B (possibly both).\n\n## SELECT\nSQL provides the SELECT statement for retrieving data from a database",
+    "student_list": [
+      {
+        "name": "Analytical Andy",
+        "understanding": "Andy has a strong grasp of both set theory and SQL. He easily understands the concept of union in set theory and can apply it when merging two sets. Additionally, Andy is confident in using the SQL SELECT statement to query databases, often using it to solve complex problems.",
+        "s_id": 0
+      },
+      {
+        "name": "Confused Cathy",
+        "understanding": "Cathy struggles with both the concept of union in set theory and the SELECT statement in SQL. She often confuses union with intersection and gets lost in writing basic SQL queries without understanding how the data retrieval process works.",
+        "s_id": 1
+      },
+      {
+        "name": "Intermediate Ian",
+        "understanding": "Ian has a moderate understanding of the union concept and can explain it in simple scenarios but sometimes struggles with edge cases. He is able to write basic SQL SELECT queries but might find advanced filtering and joining operations a bit challenging.",
+        "s_id": 2
+      },
+      {
+        "name": "Beginner Bella",
+        "understanding": "Bella is new to both set theory and SQL. She understands the basic idea of union as combining things but needs more practice to fully grasp the concept. In SQL, she has just started learning about SELECT and can perform simple queries with some guidance.",
+        "s_id": 3
+      },
+      {
+        "name": "SQL-Savvy Sam",
+        "understanding": "Sam excels in SQL, particularly with the SELECT statement. He can effortlessly retrieve and manipulate data from databases. However, his understanding of set theory is not as strong, and he sometimes incorrectly applies set concepts while querying.",
+        "s_id": 4
+      },
+      {
+        "name": "Theory-Themed Thalia",
+        "understanding": "Thalia enjoys theoretical concepts and has a robust understanding of the union of sets. She can clearly articulate differences between union, intersection, and other set operations. Her SQL skills, however, are still developing, and she is learning to apply her theoretical knowledge in practical database queries.",
+        "s_id": 5
+      },
+      {
+        "name": "Practical Paula",
+        "understanding": "Paula prefers hands-on learning and has developed a good grasp of SQL SELECT queries through practice. However, her conceptual understanding of set theory, including unions, is less refined, as she tends to skip over theoretical exercises.",
+        "s_id": 6
+      },
+      {
+        "name": "Conceptual Chloe",
+        "understanding": "Chloe has a sound understanding of the union concept in set theory and is comfortable discussing its properties and implications. In SQL, she understands the purpose of the SELECT statement but sometimes makes syntax errors when writing queries.",
+        "s_id": 7
+      },
+      {
+        "name": "Advanced Alex",
+        "understanding": "Alex is advanced in both set theory and SQL. He confidently applies the concept of union and is comfortable with complex SQL SELECT statements, including those involving nested queries and joins.",
+        "s_id": 8
+      },
+      {
+        "name": "Average Aaron",
+        "understanding": "Aaron has an average understanding of both the union concept and the SELECT statement. He can perform basic operations in set theory and SQL, though he occasionally needs help with more advanced topics for both subjects.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "9_76",
+    "L_full_text": "## union\nThe union of two sets is a set containing all elements that are in A or in B (possibly both).\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "student_list": [
+      {
+        "name": "Alice the Pretty Sure",
+        "understanding": "Alice has a good grasp of the relational algebra section but is somewhat confused about the specifics of the union operation. She thinks she understands that union involves combining sets but worries she might trip over questions that involve more complex set identification.",
+        "s_id": 0
+      },
+      {
+        "name": "Bob the Keen Learner",
+        "understanding": "Bob is relatively new to these concepts. He understands bits of relational algebra but finds it challenging to visualize. Union is something he vaguely recalls from math, but he's unsure how it applies here beyond the basic definition.",
+        "s_id": 1
+      },
+      {
+        "name": "Chris the Algebra Enthusiast",
+        "understanding": "Chris is confident about relational algebra as he has previously explored similar topics in his spare time. He sees the connection between SQL and RA and comfortably handles union operations, understanding their practical applications.",
+        "s_id": 2
+      },
+      {
+        "name": "Diana the Peaceful Observer",
+        "understanding": "Diana attends all lectures and pays attention. She gets the general idea of combining sets with unions but tends to mix it up when asked to apply it in examples. Relational algebra seems a bit abstract for her yet.",
+        "s_id": 3
+      },
+      {
+        "name": "Eve the Curious Questioner",
+        "understanding": "Eve asks lots of questions and engages frequently. She has a basic understanding of what a union does but is still building her comprehension of RA and its relationship to databases.",
+        "s_id": 4
+      },
+      {
+        "name": "Frank the Logical Analyst",
+        "understanding": "Frank is precise in his thinking and is ahead when it comes to relational algebra, often helping peers. He also has a very adept understanding of unions as set operations, linking them easily to database queries.",
+        "s_id": 5
+      },
+      {
+        "name": "Grace the Hesitant",
+        "understanding": "Grace feels overwhelmed at times. The lesson on unions made sense when demonstrated in class but she feels lost when trying to apply it independently. Relational algebra is still forming as a clear concept for her.",
+        "s_id": 6
+      },
+      {
+        "name": "Hank the Visual Learner",
+        "understanding": "Hank appreciates diagrams and flowcharts. He grasps the union when it's broken down visually and is getting a hold on relational algebra's abstract steps through practical examples.",
+        "s_id": 7
+      },
+      {
+        "name": "Ivy the Abstract Thinker",
+        "understanding": "Ivy finds herself drawn to the conceptual models of relational algebra. She's good at theoretical unions within sets but sometimes forgets how these concepts translate into tangible operations.",
+        "s_id": 8
+      },
+      {
+        "name": "Jake the SQL Seeker",
+        "understanding": "Jake's main interest is the bridge from relational algebra to SQL. He understands unions only because of their direct application to SQL queries and is therefore motivated to learn more about relational algebra.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "10_76",
+    "L_full_text": "## Intersection\nThe intersection of two given sets is the set that contains all the elements that are common to both sets.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "student_list": [
+      {
+        "name": "Alice the All-star",
+        "understanding": "Alice has a strong grasp of both concepts. She quickly identifies the intersection of complex sets and correctly applies relational algebra principles to evaluate SQL queries. She often helps her peers and engages actively in class discussions.",
+        "s_id": 0
+      },
+      {
+        "name": "Brad the Beginner",
+        "understanding": "Brad is new to the subject and still works to differentiate between basic set operations. He struggles with the nuances of relational algebra and often confuses it with SQL syntax. However, he is attentive in class and eager to improve.",
+        "s_id": 1
+      },
+      {
+        "name": "Carl the Confused",
+        "understanding": "Carl understands the idea of intersection but gets lost when sets become more complex. Relational algebra is particularly challenging for him, and he often makes mistakes in evaluating expressions. He tends to rely heavily on example problems.",
+        "s_id": 2
+      },
+      {
+        "name": "Danny the Diligent",
+        "understanding": "Danny takes thorough notes and has a solid understanding of intersection, though he has to review specifics when more complex sets are involved. His grasp of relational algebra is foundational, but he steadily improves with constant practice.",
+        "s_id": 3
+      },
+      {
+        "name": "Ella the Enthusiast",
+        "understanding": "Ella is enthusiastic about the material and demonstrates a clear understanding of both intersection and relational algebra. She is quick at solving problems involving large sets and enjoys exploring additional resources outside of class.",
+        "s_id": 4
+      },
+      {
+        "name": "Frank the Forgetful",
+        "understanding": "Frank understands the basic concept of intersection but often forgets the steps involved in relational algebra. He needs frequent reminders about different operators and sometimes confuses the order of operations.",
+        "s_id": 5
+      },
+      {
+        "name": "Grace the Gifted",
+        "understanding": "Grace has an exceptional ability to understand complex concepts and excel in both intersection and relational algebra. She often interacts with the instructor to deepen her knowledge and applies her skills to solve challenging problems.",
+        "s_id": 6
+      },
+      {
+        "name": "Hannah the Hesitant",
+        "understanding": "Hannah comprehends basic set operations but hesitates when problem complexity increases. She feels overwhelmed by relational algebra and needs more time to process the material compared to her peers.",
+        "s_id": 7
+      },
+      {
+        "name": "Ian the Intermediate",
+        "understanding": "Ian holds a moderate understanding of the material. He can correctly determine the intersection of simpler sets and uses relational algebra effectively for straightforward queries but struggles with advanced concepts.",
+        "s_id": 8
+      },
+      {
+        "name": "Jack the Jammed",
+        "understanding": "Jack is overwhelmed by both topics. He struggles to identify common elements in simple set problems and finds relational algebra convoluted and difficult to relate to SQL. He needs personalized support to improve.",
+        "s_id": 9
+      },
+      {
+        "name": "Kim the Knowledgeable",
+        "understanding": "Kim is well-versed in both concepts. She easily navigates intersections involving multiple sets and confidently applies relational algebra to optimize SQL queries. Her insights often enrich class discussions.",
+        "s_id": 10
+      }
+    ]
+  },
+  {
+    "l_id": "13_14",
+    "L_full_text": "## Tuple\nA tuple is an ordered list of n elements.\n\n## Relational data model\nThe relational model represents the database as a collection of relations.",
+    "student_list": [
+      {
+        "name": "Alice Advanced",
+        "understanding": "Alice has a thorough understanding of tuples and the relational data model. She can define a tuple as an ordered list of elements and explain how it's used in databases. She also understands the concept of relations and can articulate how the relational model encapsulates data in a structured format.",
+        "s_id": 0
+      },
+      {
+        "name": "Bob Beginner",
+        "understanding": "Bob has a very basic understanding of the lecture content. He knows that a tuple has something to do with being ordered, but he's not clear on what 'ordered' means. Regarding the relational data model, Bob is only familiar with the idea that it has to do with databases.",
+        "s_id": 1
+      },
+      {
+        "name": "Charlie Confident",
+        "understanding": "Charlie is confident in his understanding. He can explain that a tuple is an ordered list of elements and give examples. Charlie understands the relational data model as a collection of such tuples, forming relations, and can discuss basic database operations and structures.",
+        "s_id": 2
+      },
+      {
+        "name": "Denise Diligent",
+        "understanding": "Denise has diligently studied the materials and can distinguish between tuples and lists by their use of ordering. She understands the principles behind the relational data model and how it simplifies database management through structured data representation.",
+        "s_id": 3
+      },
+      {
+        "name": "Evan Enthusiastic",
+        "understanding": "Evan is enthusiastic but still lacks a deep comprehension. He correctly identifies that tuples and relations are important but struggles with in-depth explanations and real-world applications.",
+        "s_id": 4
+      },
+      {
+        "name": "Fiona Functional",
+        "understanding": "Fiona has a functional level of understanding where she can use the concepts correctly in problem-solving scenarios. She describes a tuple correctly and understands relations in the context of simple database queries.",
+        "s_id": 5
+      },
+      {
+        "name": "Gary Guesswork",
+        "understanding": "Gary relies on guesswork most of the time. He understands that both tuples and the relational model are foundational in databases but struggles to provide definitions or real examples.",
+        "s_id": 6
+      },
+      {
+        "name": "Hannah Holistic",
+        "understanding": "Hannah has a holistic understanding. She can discuss how tuples and the relational data model interrelate and their significance in data organization, further discussing examples like SQL tables.",
+        "s_id": 7
+      },
+      {
+        "name": "Ivy Intermediate",
+        "understanding": "Ivy is at an intermediate level. She can mostly explain what a tuple is and describe how relations form a database structure without going too deep into technical jargon.",
+        "s_id": 8
+      },
+      {
+        "name": "Jason Just-Getting-By",
+        "understanding": "Jason is just getting by. He knows the definitions of tuple and relational data model as seen in lectures, but cannot confidently apply the concepts to practical scenarios yet.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "18_27",
+    "L_full_text": "## Superkey\nA superkey SK of R is a subset of attributes of R.\n\n## Candidate key\nA candidate key is a combination of attributes that can be uniquely used to identify a database record without referring to any other data.",
+    "student_list": [
+      {
+        "name": "Alice Advanced",
+        "understanding": "Alice understands both superkey and candidate key concepts thoroughly. She can differentiate between them easily and often helps her classmates by providing examples where a superkey is not a candidate key.",
+        "s_id": 0
+      },
+      {
+        "name": "Bob Beginner",
+        "understanding": "Bob has a basic understanding of what a superkey is but struggles to differentiate between a superkey and a candidate key. He often confuses the two terms and needs more illustrative examples to comprehend the distinction.",
+        "s_id": 1
+      },
+      {
+        "name": "Charlie Competent",
+        "understanding": "Charlie has a solid grasp of both superkey and candidate key concepts. He understands the definitions and can provide simple examples; however, he sometimes hesitates when dealing with more complex database schemas.",
+        "s_id": 2
+      },
+      {
+        "name": "Dana Diligent",
+        "understanding": "Dana works hard to understand the material but finds it challenging to grasp the abstract nature of keys in databases. She can often describe a superkey but requires assistance to identify candidate keys correctly.",
+        "s_id": 3
+      },
+      {
+        "name": "Eli Expert",
+        "understanding": "Eli is fluent in distinguishing between superkeys and candidate keys within database contexts. He can apply these concepts to real-world scenarios efficiently and often designs database tables with these keys in mind.",
+        "s_id": 4
+      },
+      {
+        "name": "Frank Forgetful",
+        "understanding": "Frank occasionally remembers the concepts related to superkeys and candidate keys but struggles to recall them accurately during discussions or exams. He benefits from revisiting the lecture notes frequently.",
+        "s_id": 5
+      },
+      {
+        "name": "Grace Growing",
+        "understanding": "Grace has shown significant improvement in understanding superkeys and candidate keys. She can now explain the basics and is becoming more confident in applying these concepts to various database examples.",
+        "s_id": 6
+      },
+      {
+        "name": "Hana Hesitant",
+        "understanding": "Hana is unsure about her understanding of the lecture content. She knows a superkey is a subset of attributes but needs guided practice to confidently identify a candidate key in a given set of attributes.",
+        "s_id": 7
+      },
+      {
+        "name": "Ivy Inquisitive",
+        "understanding": "Ivy has a curious nature and asks insightful questions when discussing superkeys and candidate keys. She is beginning to see how these concepts apply beyond textbook definitions, though she still needs more practice.",
+        "s_id": 8
+      },
+      {
+        "name": "Jake Journeyman",
+        "understanding": "Jake has an intermediate understanding, being able to identify superkeys but occasionally missing some nuances that make a superkey a candidate key. He is actively engaging in discussions to refine his understanding.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "25_26",
+    "L_full_text": "## DROP TABLE\nThe DROP TABLE statement is used to remove an existing relation schema from a database schema.\n\n## ALTER TABLE\nALTER TABLE is used to add, delete/drop or modify columns in the existing table. It is also used to add and drop various constraints on the existing table.",
+    "student_list": [
+      {
+        "name": "Confident Claire",
+        "understanding": "Claire has a solid grasp of the lecture content. She can accurately describe when and why you would use both DROP TABLE and ALTER TABLE commands and understands the implications of each action on database schemas.",
+        "s_id": 0
+      },
+      {
+        "name": "Novice Neil",
+        "understanding": "Neil is new to SQL and has a basic understanding. He recognizes that DROP TABLE is for removing tables and ALTER TABLE is for modifying them, but he struggles to explain how each action affects database constraints and dependencies.",
+        "s_id": 1
+      },
+      {
+        "name": "Forgetful Fred",
+        "understanding": "Fred attended the lecture but tends to forget specifics. He vaguely remembers that ALTER TABLE can 'do a lot of stuff' to tables but confuses DROP TABLE with DELETE due to their similar sounds.",
+        "s_id": 2
+      },
+      {
+        "name": "Saturnine Sara",
+        "understanding": "Sara has a negative attitude towards the lecture content, feeling it's too complex. She understands that DROP TABLE deletes a table but finds the various uses of ALTER TABLE confusing, especially when it comes to altering constraints.",
+        "s_id": 3
+      },
+      {
+        "name": "Punctilious Paul",
+        "understanding": "Paul is very detail-oriented and understands both commands well. He can distinguish between the different types of modifications ALTER TABLE can perform and the cascading effects of DROP TABLE on dependent objects.",
+        "s_id": 4
+      },
+      {
+        "name": "Pragmatic Priya",
+        "understanding": "Priya views the lecture content practically and focuses on the real-world applications. She understands when to use each command appropriately and can apply them effectively in a project setting, although she might overlook some edge cases.",
+        "s_id": 5
+      },
+      {
+        "name": "Cautious Carl",
+        "understanding": "Carl is careful about database changes due to past experiences. He understands that DROP TABLE is irreversible and ensures he knows about data backups but remains unsure about the effect of ALTER TABLE on existing data integrity constraints.",
+        "s_id": 6
+      },
+      {
+        "name": "Enthusiastic Emily",
+        "understanding": "Emily was very engaged during the lecture. She not only understands the differences and uses of DROP TABLE and ALTER TABLE, but she also began researching further about database optimization related to these commands.",
+        "s_id": 7
+      },
+      {
+        "name": "Bored Boris",
+        "understanding": "Boris found the lecture dull and paid little attention. He has a very superficial understanding and often mixes up ALTER TABLE functionalities with other SQL commands, such as UPDATE.",
+        "s_id": 8
+      },
+      {
+        "name": "Analytical Anna",
+        "understanding": "Anna has a keen analytical mind and a clear understanding of the lecture. She is able to explain the complex dependencies and scenarios where improper use of DROP TABLE and ALTER TABLE could lead to errors or data loss.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "29_42",
+    "L_full_text": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Natural Join\nA natural join retains all the data of the two tables for only the matched rows, without duplication.",
+    "student_list": [
+      {
+        "name": "Alice the Beginner",
+        "understanding": "Alice has just started learning SQL and has a basic grasp of the SELECT statement, understanding that it retrieves data from a database. However, the concept of a natural join is still confusing for her, and she struggles with understanding how it works without duplication.",
+        "s_id": 0
+      },
+      {
+        "name": "Bob the Intermediate",
+        "understanding": "Bob has a decent understanding of SQL queries. He knows how to use the SELECT statement to fetch data efficiently. Bob understands the purpose of a natural join but sometimes struggles with visualizing how it retains data only for matched rows.",
+        "s_id": 1
+      },
+      {
+        "name": "Charlie the Proficient",
+        "understanding": "Charlie is proficient with SQL and utilizes the SELECT statement to perform complex queries. He has a clear understanding of natural joins and can explain how matched row data is retained without duplicates.",
+        "s_id": 2
+      },
+      {
+        "name": "Diane the Enthusiast",
+        "understanding": "Diane is enthusiastic about learning SQL. She understands the basics of SELECT queries and is eager to try them out. However, her understanding of natural joins is still developing; she's aware they match rows but is unsure about the mechanics of avoiding duplication.",
+        "s_id": 3
+      },
+      {
+        "name": "Ethan the Advanced Learner",
+        "understanding": "Ethan has an advanced understanding of the lecture content. The SELECT statement is second nature to him. He appreciates the elegance of natural joins and has practical knowledge of implementing them in real-world scenarios.",
+        "s_id": 4
+      },
+      {
+        "name": "Fiona the Visual Learner",
+        "understanding": "Fiona learns best through visualization. She understands that SELECT is for retrieving data, but she benefits from diagrams when learning about natural joins to grasp how matched rows are kept without duplication.",
+        "s_id": 5
+      },
+      {
+        "name": "George the Struggler",
+        "understanding": "George finds SQL challenging. He understands that the SELECT statement is for retrieving data, but beyond that, his comprehension is limited. The concept of a natural join seems abstract to him.",
+        "s_id": 6
+      },
+      {
+        "name": "Hannah the Curious",
+        "understanding": "Hannah loves to explore new concepts and quickly grasped the basics of the SELECT statement. She's intrigued by natural joins and seeks to understand the underlying mechanics, although she's not yet fully comfortable using them.",
+        "s_id": 7
+      },
+      {
+        "name": "Ian the Practical",
+        "understanding": "Ian prefers hands-on learning. He knows how to write SELECT statements effectively and has a practical understanding of natural joins from implementing them in exercises, though he might struggle with theoretical explanations.",
+        "s_id": 8
+      },
+      {
+        "name": "Jane the Theoretical",
+        "understanding": "Jane enjoys theoretical aspects and easily understood the syntax and purpose of the SELECT statement. She has a theoretical understanding of natural joins but needs more practice to feel entirely comfortable with their application.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "29_44",
+    "L_full_text": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## EXISTS\nThe EXISTS condition in SQL is used to check whether the result of a correlated nested query is empty (contains no tuples) or not. The result of EXISTS is a boolean value True or False. It can be used in a SELECT, UPDATE, INSERT or DELETE statement.",
+    "student_list": [
+      {
+        "name": "Curious Beginner",
+        "understanding": "This student has recently been introduced to SQL and is eager to learn. They understand the basic purpose of the SELECT statement but are still confused about how EXISTS works and when to utilize it.",
+        "s_id": 0
+      },
+      {
+        "name": "Diligent Intermediate",
+        "understanding": "Having taken a few introductory classes, this student comfortably uses the SELECT statement for simple queries. They have begun to grasp the purpose of EXISTS but occasionally struggle with visualizing how it interacts with nested queries.",
+        "s_id": 1
+      },
+      {
+        "name": "Advanced Learner",
+        "understanding": "This student has a strong grasp of SQL and can efficiently write queries with both SELECT and EXISTS. They understand EXISTS's function in determining the presence of tuples and can apply it in complex scenarios.",
+        "s_id": 2
+      },
+      {
+        "name": "Practical Practitioner",
+        "understanding": "While not the most theoretically inclined, this student has real-world experience using SQL. They regularly use SELECT and are familiar with EXISTS, recognizing its value in checking data existence but lack deep conceptual understanding.",
+        "s_id": 3
+      },
+      {
+        "name": "Inquisitive Novice",
+        "understanding": "As a newcomer to databases, this student has a fragile understanding of SQL. They know SELECT as a means to retrieve data but are perplexed by EXISTS and its application in statements.",
+        "s_id": 4
+      },
+      {
+        "name": "Struggling Newcomer",
+        "understanding": "This student is struggling with SQL foundations. They find SELECT ambiguous and are baffled by the concept of EXISTS, often confusing it with other clauses.",
+        "s_id": 5
+      },
+      {
+        "name": "Enthusiastic Explorer",
+        "understanding": "A fast learner who enjoys exploring new topics, this student has quickly picked up SELECT and is experimenting with EXISTS in sample queries. They make occasional errors in syntax and logic, needing further practice.",
+        "s_id": 6
+      },
+      {
+        "name": "Conceptual Challenger",
+        "understanding": "Strong in theoretical understanding, this student can explain SQL concepts clearly. They appreciate the role of EXISTS in optimizing queries but sometimes have difficulty implementing their theoretical knowledge in practical scenarios.",
+        "s_id": 7
+      },
+      {
+        "name": "Occasional User",
+        "understanding": "This student uses SQL sporadically and has a reasonable understanding of SELECT. They are aware of EXISTS but have rarely used it, causing occasional hesitation and confusion when tasked with nested queries.",
+        "s_id": 8
+      },
+      {
+        "name": "Confident Coder",
+        "understanding": "A seasoned SQL user, this student can construct queries with both SELECT and EXISTS without hesitation. They understand how EXISTS impacts query performance and can effectively implement it in different SQL operations.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "29_36",
+    "L_full_text": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## GROUP BY\nGROUP BY attribute list groups tuples for each value combination in the attribute list.",
+    "student_list": [
+      {
+        "name": "Expert Emilia",
+        "understanding": "Emilia has a deep understanding of both the SELECT and GROUP BY clauses. She can write complex queries involving nested SELECT statements and use GROUP BY to summarize data efficiently.",
+        "s_id": 0
+      },
+      {
+        "name": "Proficient Paul",
+        "understanding": "Paul has a solid grasp of the SELECT statement and knows how to use GROUP BY for basic data aggregation tasks. He occasionally needs help with more advanced queries.",
+        "s_id": 1
+      },
+      {
+        "name": "Average Anna",
+        "understanding": "Anna understands the basic syntax of the SELECT statement and can use GROUP BY for simple tasks, like counting or summing values. She sometimes struggles with understanding how GROUP BY manages multiple columns.",
+        "s_id": 2
+      },
+      {
+        "name": "Struggling Sam",
+        "understanding": "Sam understands the basic concept of SELECT but often makes mistakes with syntax. GROUP BY remains confusing for him, especially when dealing with multiple fields.",
+        "s_id": 3
+      },
+      {
+        "name": "Beginner Betty",
+        "understanding": "Betty is new to SQL and can perform basic SELECT statements with guidance. She hasn\u2019t fully grasped the purpose of GROUP BY and needs more practice with it.",
+        "s_id": 4
+      },
+      {
+        "name": "Confident Chris",
+        "understanding": "Chris is confident with the SELECT statement and can comfortably use GROUP BY for typical use cases. Occasionally, Chris misapplies aggregation functions with GROUP BY.",
+        "s_id": 5
+      },
+      {
+        "name": "Diligent Dana",
+        "understanding": "Dana is diligent and understands the SELECT statement well. She is working on improving her GROUP BY skills, especially in complex use cases.",
+        "s_id": 6
+      },
+      {
+        "name": "Inquisitive Ian",
+        "understanding": "Ian is curious and experiments with SELECT queries. He is beginning to explore the possibilities of GROUP BY but makes occasional conceptual errors.",
+        "s_id": 7
+      },
+      {
+        "name": "Reliable Ron",
+        "understanding": "Ron reliably performs standard SELECT operations and understands the necessity of GROUP BY. He occasionally forgets about needing aggregate functions with GROUP BY.",
+        "s_id": 8
+      },
+      {
+        "name": "Uncertain Uma",
+        "understanding": "Uma has a rudimentary understanding of SELECT statements, but she feels uncertain about using GROUP BY. She often confuses its usage with simple WHERE clauses.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "29_32",
+    "L_full_text": "## SELECT\nSQL provides the SELECT statement for retrieving data from a database\n\n## Query\nA query is a request for data or information from a database table or combination of tables.",
+    "student_list": [
+      {
+        "name": "Alex the Avid Learner",
+        "understanding": "Alex understands the concept of the SELECT statement very well. They can write basic queries independently and grasp how to retrieve data from a single table.",
+        "s_id": 0
+      },
+      {
+        "name": "Bailey the Beginner",
+        "understanding": "Bailey is new to SQL and has a limited understanding. They know the purpose of the SELECT statement but struggle with its application and syntax.",
+        "s_id": 1
+      },
+      {
+        "name": "Casey the Curious Mind",
+        "understanding": "Casey has a moderate understanding. They understand basic SELECT statements but are curious about how to combine data from multiple tables using queries.",
+        "s_id": 2
+      },
+      {
+        "name": "Devin the Distracted",
+        "understanding": "Devin finds it challenging to focus and has little understanding of SELECT statements. They understand it involves data retrieval but often confuse SQL syntax.",
+        "s_id": 3
+      },
+      {
+        "name": "Emery the Experienced",
+        "understanding": "Emery has a thorough understanding of SELECT queries. They can efficiently retrieve data using various clauses and have experimented with complex queries.",
+        "s_id": 4
+      },
+      {
+        "name": "Frankie the Frustrated",
+        "understanding": "Frankie struggles with the syntax and logic of SELECT statements, although they understand the concept. Frequent errors prevent them from experimenting freely.",
+        "s_id": 5
+      },
+      {
+        "name": "Jordan the Just-Getting-There",
+        "understanding": "Jordan has a basic understanding. They know how to perform simple queries but often need help with designing queries that involve conditions.",
+        "s_id": 6
+      },
+      {
+        "name": "Morgan the Methodical",
+        "understanding": "Morgan possesses a good understanding of SELECT statements and employs a structured methodological approach when writing queries, ensuring accuracy.",
+        "s_id": 7
+      },
+      {
+        "name": "Taylor the Theorist",
+        "understanding": "Taylor has a solid grasp of the theory behind SELECT statements and the role of queries but occasionally struggles with practical application and syntax.",
+        "s_id": 8
+      },
+      {
+        "name": "Sam the Skeptic",
+        "understanding": "Sam doubts their understanding despite a reasonable grasp of the basics. They are aware of the SELECT purpose but lack confidence in writing queries without guidance.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "74_75",
+    "L_full_text": "## Boyce-Codd normal form (BCNF)\nBoyce-Codd Normal Form (BCNF) is one of the forms of database normalization. A database table is in BCNF if and only if there are no non-trivial functional dependencies of attributes on anything other than a superset of a candidate key.\n\n## Third normal form (3NF)\nThe third normal form \u2014 or 3NF \u2014 is part of a set of concepts for database normalization that also includes first normal form (1NF) and second normal form (2NF).",
+    "student_list": [
+      {
+        "name": "Alice - The Overachiever",
+        "understanding": "Alice has a thorough grasp of both Boyce-Codd Normal Form (BCNF) and Third Normal Form (3NF). She not only understands the definitions but can also apply these concepts effectively in designing databases. She can identify functional dependencies and candidate keys with ease.",
+        "s_id": 0
+      },
+      {
+        "name": "Bob - The Diligent Learner",
+        "understanding": "Bob shows solid understanding of 3NF and is trying hard to wrap his head around BCNF. He understands the basics of functional dependencies but sometimes struggles to identify non-trivial dependencies. With a bit more practice, he could master these concepts.",
+        "s_id": 1
+      },
+      {
+        "name": "Charlie - The Curious Novice",
+        "understanding": "Charlie is new to database concepts and has a basic grasp of 3NF. He knows it involves eliminating transitive dependencies but is unsure about the specifics of BCNF. He often asks questions about candidate keys and dependencies to fill in gaps in his understanding.",
+        "s_id": 2
+      },
+      {
+        "name": "David - The Practical Thinker",
+        "understanding": "David understands 3NF well and knows how it is applied in real-world scenarios. He tends to think from a practical perspective, which sometimes makes it hard for him to comprehend the theoretical nuances of BCNF, although he understands its core principle.",
+        "s_id": 3
+      },
+      {
+        "name": "Ella - The Reluctant Participant",
+        "understanding": "Ella has minimal understanding of both 3NF and BCNF. She remembers hearing about normal forms but struggles to remember which rules apply to each. She tends to rely on peers for help with assignments involving these concepts.",
+        "s_id": 4
+      },
+      {
+        "name": "Frank - The Memorizer",
+        "understanding": "Frank has memorized the definitions of BCNF and 3NF but lacks deeper comprehension. He struggles to apply these concepts to solve practical database normalization problems. He is good at theoretical exams but may not perform well in practical applications.",
+        "s_id": 5
+      },
+      {
+        "name": "Grace - The Conceptualizer",
+        "understanding": "Grace understands the theory behind 3NF and BCNF very well and can conceptually explain why these normal forms are important in relational databases. However, she occasionally makes mistakes when asked to implement these concepts in database design.",
+        "s_id": 6
+      },
+      {
+        "name": "Henry - The Struggler",
+        "understanding": "Henry finds the concepts of BCNF and 3NF confusing and is fairly perplexed by the difference between functional dependencies and the idea of normalization. He shows willingness to learn but currently lacks clarity on these topics.",
+        "s_id": 7
+      },
+      {
+        "name": "Ivy - The Tech Enthusiast",
+        "understanding": "Ivy is well-versed in modern database technologies and has a good understanding of 3NF. She knows about BCNF theoretically but is more interested in how database systems handle normalization automatically. She is more focused on tools rather than theory.",
+        "s_id": 8
+      },
+      {
+        "name": "Jack - The Logical Analyst",
+        "understanding": "Jack has a strong logical mind and understands functional dependencies innately. He can quickly diagnose a database's normalization issues and suggests going beyond 3NF to BCNF with ease. His peers often rely on him for insightful explanations.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "71_74_75",
+    "L_full_text": "## Normalisation\nA common approach starts with a universal relation and applies decomposition to create new relations that satisfy certain normal forms (i.e. normalization).\n\n## Boyce-Codd normal form (BCNF)\nBoyce-Codd Normal Form (BCNF) is one of the forms of database normalization. A database table is in BCNF if and only if there are no non-trivial functional dependencies of attributes on anything other than a superset of a candidate key.\n\n## Third normal form (3NF)\nThe third normal form \u2014 or 3NF \u2014 is part of a set of concepts for database normalization that also includes first normal form (1NF) and second normal form (2NF).",
+    "student_list": [
+      {
+        "name": "Alice the Novice",
+        "understanding": "Alice is new to database concepts and struggles with understanding the basic definitions. She knows that normalization relates to database structure but is unsure about the purpose or process.",
+        "s_id": 0
+      },
+      {
+        "name": "Brian the Basics",
+        "understanding": "Brian has a basic understanding of normalization and can identify that it involves breaking down a universal relation, but he is confused about the specific normal forms and their distinctions.",
+        "s_id": 1
+      },
+      {
+        "name": "Chloe the Confused",
+        "understanding": "Chloe has heard of BCNF and 3NF but frequently mixes them up. She understands they relate to organizing databases but cannot define the conditions that need to be met for each.",
+        "s_id": 2
+      },
+      {
+        "name": "Daniel the Diligent",
+        "understanding": "Daniel diligently keeps up with lectures and understands that BCNF is more stringent than 3NF, but he needs more examples to fully grasp the concept of functional dependencies.",
+        "s_id": 3
+      },
+      {
+        "name": "Emma the Enthusiast",
+        "understanding": "Emma is enthusiastic about databases and understands the basics of normalization. She can explain 3NF and has heard of BCNF but sometimes overlooks the finer points of their distinctions.",
+        "s_id": 4
+      },
+      {
+        "name": "Felix the Focused",
+        "understanding": "Felix is focused on mastering database normalization. He understands 1NF, 2NF, and 3NF well and is delving into BCNF. He can describe the purpose of avoiding non-trivial functional dependencies.",
+        "s_id": 5
+      },
+      {
+        "name": "Grace the Gradual Learner",
+        "understanding": "Grace is gradually building her knowledge. She understands the principles behind 1NF and 2NF but finds BCNF daunting. She knows BCNF involves more complex dependencies but lacks confidence in application.",
+        "s_id": 6
+      },
+      {
+        "name": "Henry the Hands-On",
+        "understanding": "Henry learns best through practice. He can normalize simple databases to 3NF independently and is starting to recognize when BCNF is needed, but he needs more practice to solidify his understanding.",
+        "s_id": 7
+      },
+      {
+        "name": "Isabel the Inquisitive",
+        "understanding": "Isabel is inquisitive and often asks questions about the practical applications of BCNF and 3NF in real-world databases. She understands the theory but seeks more information on its significance in industry.",
+        "s_id": 8
+      },
+      {
+        "name": "Jack the Jack-of-All-Trades",
+        "understanding": "Jack has a broader understanding due to his interest in various subjects. He recalls details about 1NF, 2NF, 3NF, and BCNF from previous courses but tends to mix them up without regular revision.",
+        "s_id": 9
+      },
+      {
+        "name": "Laura the Logical",
+        "understanding": "Laura approaches her studies logically and understands the hierarchy of normal forms. She can describe each normal form's requirements clearly, especially the nuances of functional dependencies in BCNF.",
+        "s_id": 10
+      }
+    ]
+  },
+  {
+    "l_id": "76_77",
+    "L_full_text": "## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.\n\n## Projection\nchoose certain attributes (i.e., columns).",
+    "student_list": [
+      {
+        "name": "Alice the Enthusiast",
+        "understanding": "Alice has an excellent grasp of relational algebra and can easily explain concepts like projection to her peers without assistance. She has done extra reading and understands the theoretical underpinning of relational algebra well.",
+        "s_id": 0
+      },
+      {
+        "name": "Ben the Confident",
+        "understanding": "Ben confidently understands the basics of projection in relational algebra and feels comfortable performing simple tasks. However, he occasionally struggles with more complex queries.",
+        "s_id": 1
+      },
+      {
+        "name": "Charlie the Cautious",
+        "understanding": "Charlie understands the essentials of projection but is still cautious about applying it in problem-solving contexts. He often double-checks his work and needs reinforcement on related concepts.",
+        "s_id": 2
+      },
+      {
+        "name": "Dana the Intermediate",
+        "understanding": "Dana has a solid understanding of relational algebra and projection. She can carry out intermediate queries but sometimes requires hints to recall advanced topics covered in the lecture.",
+        "s_id": 3
+      },
+      {
+        "name": "Elliot the Rote Learner",
+        "understanding": "Elliot memorized key components of the lecture, but his understanding of projection is purely formulaic, and he struggles to conceptualize applications without examples.",
+        "s_id": 4
+      },
+      {
+        "name": "Fiona the Curious",
+        "understanding": "Fiona has a good understanding of the lecture content and often explores more advanced topics, sometimes jumping ahead in the material to deepen her understanding of relational algebra.",
+        "s_id": 5
+      },
+      {
+        "name": "George the Distracted",
+        "understanding": "George has a patchy understanding of the lecture content due to distractions in class. He has a basic awareness of what projection involves but lacks depth and practical application knowledge.",
+        "s_id": 6
+      },
+      {
+        "name": "Hanna the Crammer",
+        "understanding": "Hanna crammed before the quiz and has a surface-level understanding of projection, which might suffice for the quiz but doesn't ensure long-term retention or deep comprehension.",
+        "s_id": 7
+      },
+      {
+        "name": "Ian the Analytical",
+        "understanding": "Ian deeply understands the principles of relational algebra, and his analytical skills help him apply concepts of projection effectively in different scenarios and problem-solving tasks.",
+        "s_id": 8
+      },
+      {
+        "name": "Julia the Struggler",
+        "understanding": "Julia finds relational algebra particularly challenging and is not confident in understanding projection. She requires additional tutoring to improve her comprehension of the basic concepts.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "76_78",
+    "L_full_text": "## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.\n\n## Selection\nSelect operation chooses the subset of tuples from the relation that satisfies the given condition mentioned in the syntax of selection. The selection operation is also known as horizontal partitioning since it partitions the table or relation horizontally.",
+    "student_list": [
+      {
+        "name": "Alice the Advanced",
+        "understanding": "Alice has a deep understanding of relational algebra and can confidently explain both the theoretical underpinnings and practical applications of selection as horizontal partitioning.",
+        "s_id": 0
+      },
+      {
+        "name": "Ben the Beginner",
+        "understanding": "Ben has a minimal grasp of relational algebra. He understands that selection involves filtering data but struggles with the more complex concepts of how it implements horizontal partitioning.",
+        "s_id": 1
+      },
+      {
+        "name": "Charlie the Confident",
+        "understanding": "Charlie is fairly confident with the basic principles of relational algebra and can apply the select operation independently. He understands the concept of horizontal partitioning in theory, though practical implementation needs reinforcement.",
+        "s_id": 2
+      },
+      {
+        "name": "Diana the Distracted",
+        "understanding": "Diana has a poor understanding of the material. Frequent distractions during the lectures mean that she can't differentiate between the select operation and other relational algebra operations.",
+        "s_id": 3
+      },
+      {
+        "name": "Evan the Eager",
+        "understanding": "Evan is eager to learn and has a good foundational understanding of relational algebra. He\u2019s able to correctly identify when and why to use the selection operation, though he might need guidance in complex queries.",
+        "s_id": 4
+      },
+      {
+        "name": "Fiona the Flustered",
+        "understanding": "Fiona is often overwhelmed by the technical details of relational algebra. She knows selection is important but gets confused by its syntax and fails to connect it to practical examples effectively.",
+        "s_id": 5
+      },
+      {
+        "name": "George the Generalist",
+        "understanding": "George has a general understanding of relational algebra. He knows enough to apply selection in simple cases but lacks depth in understanding how horizontal partitioning relates to larger database management concepts.",
+        "s_id": 6
+      },
+      {
+        "name": "Hannah the Hands-on",
+        "understanding": "Hannah excels in practical applications. She understands how to apply selection to datasets effectively but sometimes overlooks the underlying theory of relational algebra.",
+        "s_id": 7
+      },
+      {
+        "name": "Ian the Inquisitive",
+        "understanding": "Ian always asks questions to clarify his understanding. He\u2019s developed a good grasp of using selection for horizontal partitioning but occasionally misinterprets when multiple conditions are involved.",
+        "s_id": 8
+      },
+      {
+        "name": "Julia the Just Okay",
+        "understanding": "Julia\u2019s understanding is adequate for basic application. She can perform selection operations when prompted but might not fully grasp the intricacies behind its relational algebra context.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "33_76",
+    "L_full_text": "## Join\nWhen we want to retrieve data from more than one relation, we often need to use join operations.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "student_list": [
+      {
+        "name": "Adept Alex",
+        "understanding": "Alex has a strong grasp of relational algebra and can write complex JOIN queries with ease. They understand how relational algebra forms the theoretical foundation for SQL operations.",
+        "s_id": 0
+      },
+      {
+        "name": "Intermediate Iris",
+        "understanding": "Iris has a good understanding of basic JOIN operations and can handle simple relational algebra expressions. However, they occasionally struggle with more complex joins and nested queries.",
+        "s_id": 1
+      },
+      {
+        "name": "Beginner Ben",
+        "understanding": "Ben has just started learning about JOIN operations and relational algebra. He understands the basic concept of combining tables but finds applying the theory to complex problems challenging.",
+        "s_id": 2
+      },
+      {
+        "name": "Confident Chloe",
+        "understanding": "Chloe is confident in her ability to perform JOIN operations and can explain how relational algebra translates into SQL queries. She often helps peers who are struggling with these concepts.",
+        "s_id": 3
+      },
+      {
+        "name": "Nervous Neil",
+        "understanding": "Neil understands the purpose of JOINs but feels overwhelmed when multiple joins and relational algebra come into play. He needs more practice to gain confidence.",
+        "s_id": 4
+      },
+      {
+        "name": "Curious Carla",
+        "understanding": "Carla is very curious about the concepts and has delved into additional resources. She understands the basics well and is eager to learn more about advanced applications.",
+        "s_id": 5
+      },
+      {
+        "name": "Distracted Dan",
+        "understanding": "Dan has a basic understanding of the material but often gets distracted during lectures, leading to some gaps in his understanding, particularly with the intricacies of relational algebra.",
+        "s_id": 6
+      },
+      {
+        "name": "Overwhelmed Olivia",
+        "understanding": "Olivia finds JOIN operations challenging, especially when combined with relational algebra. She often mixes up different types of joins and feels overwhelmed by the details.",
+        "s_id": 7
+      },
+      {
+        "name": "Practical Paula",
+        "understanding": "Paula has a stronger grasp of practical SQL queries than theory. She can perform JOIN operations by following script examples but struggles to explain the underlying relational algebra concepts.",
+        "s_id": 8
+      },
+      {
+        "name": "Studious Sam",
+        "understanding": "Sam is dedicated and has studied the material thoroughly. He understands both the theoretical and practical aspects of JOIN operations and relational algebra.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "33_76_78",
+    "L_full_text": "## Join\nWhen we want to retrieve data from more than one relation, we often need to use join operations.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.\n\n## Selection\nSelect operation chooses the subset of tuples from the relation that satisfies the given condition mentioned in the syntax of selection. The selection operation is also known as horizontal partitioning since it partitions the table or relation horizontally.",
+    "student_list": [
+      {
+        "name": "Eager Emily",
+        "understanding": "Emily has a strong grasp of relational algebra and SQL operations. She understands the concept of joins thoroughly and can explain how different types of joins affect data retrieval. Her understanding of selection operations is clear, recognizing its role in filtering data effectively.",
+        "s_id": 0
+      },
+      {
+        "name": "Curious Carlos",
+        "understanding": "Carlos has a decent understanding of the join operations and knows how they are used to retrieve data from multiple relations. He is aware of how selection operations work but needs a bit more practice with complex conditions. He's on track with relational algebra basics.",
+        "s_id": 1
+      },
+      {
+        "name": "Analytical Anna",
+        "understanding": "Anna is excellent at applying concepts of relational algebra to SQL queries. She clearly understands the purpose and execution of join operations and can distinguish between inner and outer joins easily. Her knowledge of the selection operation is strong, and she can logically partition data.",
+        "s_id": 2
+      },
+      {
+        "name": "Struggling Sam",
+        "understanding": "Sam is having trouble understanding the application of join operations. He finds it challenging to see how different joins result in different datasets. He has a basic understanding of selection but often gets confused with multiple conditions.",
+        "s_id": 3
+      },
+      {
+        "name": "Meticulous Mia",
+        "understanding": "Mia excels in understanding the details of join operations and is particularly good at using them in combination with other SQL operations. She fully understands the implementation of selection, including complex conditional logic in SQL statements.",
+        "s_id": 4
+      },
+      {
+        "name": "Novice Nathan",
+        "understanding": "Nathan has recently been introduced to these concepts and is still familiarizing himself with the terms. He has a very basic understanding of joins and selections and needs more examples and practice to solidify his knowledge.",
+        "s_id": 5
+      },
+      {
+        "name": "Thorough Theo",
+        "understanding": "Theo has a comprehensive understanding of relational algebra as it applies to join and selection operations. He appreciates the intermediate role of relational algebra between theory and practice in SQL queries.",
+        "s_id": 6
+      },
+      {
+        "name": "Perplexed Patty",
+        "understanding": "Patty finds relational algebra to be abstract and struggles to connect it with SQL operations. She sometimes understands joins conceptually but gets lost in the execution. Her grasp of selection operations is basic, and she finds complex conditions difficult.",
+        "s_id": 7
+      },
+      {
+        "name": "Confident Chris",
+        "understanding": "Chris is confident with the material, particularly the logical application of join and selection operations. He can effectively use relational algebra to bridge between theoretical concepts and their practical implementation in SQL.",
+        "s_id": 8
+      },
+      {
+        "name": "Diligent Dana",
+        "understanding": "Dana has put in a lot of effort to understand the lecture content. She is good with the theory and practice of join operations and understands the significance of selection logic. Her challenge lies in efficiently optimizing queries using these skills.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "68_76",
+    "L_full_text": "## Equivalent\nTwo or more than two sets of functional dependencies are called equivalence if the right-hand side of one set of functional dependency can be determined using the second FD set, similarly, the right-hand side of the second FD set can be determined using the first FD set.\n\n## Relational Algebra\nRelational algebra (RA) provides an intermediate step for evaluating SQL.",
+    "student_list": [
+      {
+        "name": "Alice the Ace",
+        "understanding": "Alice has a comprehensive understanding of both equivalent functional dependencies and relational algebra. She can easily identify equivalent functional dependencies by applying closure concepts and has previously worked with relational algebra expressions in her projects.",
+        "s_id": 0
+      },
+      {
+        "name": "Bob the Beginner",
+        "understanding": "Bob has a basic understanding of the lecture content. He grasps the idea that functional dependencies are essential in databases but struggles with identifying equivalences. Relational algebra is still quite abstract for him, requiring more practice.",
+        "s_id": 1
+      },
+      {
+        "name": "Cathy the Curious",
+        "understanding": "Cathy has an inquisitive nature and understood the concept of equivalence in functional dependencies during the lecture. However, she finds relational algebra a bit confusing, particularly with complex queries, and is keen to explore more examples.",
+        "s_id": 2
+      },
+      {
+        "name": "Dylan the Diligent",
+        "understanding": "Dylan studies diligently and can determine the equivalence between sets of functional dependencies through methodical practice. Although he knows the basics of relational algebra, he tends to make mistakes when translating SQL queries into relational algebra.",
+        "s_id": 3
+      },
+      {
+        "name": "Eva the Expert",
+        "understanding": "Eva has an advanced grasp of the subject matter. She not only knows how to find equivalent functional dependencies but can also teach others. Relational algebra is second nature to her, having used it extensively in previous coursework.",
+        "s_id": 4
+      },
+      {
+        "name": "Frank the Forgetful",
+        "understanding": "Frank tends to forget details soon after lectures. He has a vague recollection of what equivalence in functional dependencies involves and often confuses it with other concepts. Relational algebra feels overwhelming without consistent revision.",
+        "s_id": 5
+      },
+      {
+        "name": "Grace the Good",
+        "understanding": "Grace performs well generally and understood the idea of equivalent functional dependencies during the class exercises. She can remember basic relational algebra operations but sometimes lacks confidence when constructing complex expressions.",
+        "s_id": 6
+      },
+      {
+        "name": "Harry the Hard Worker",
+        "understanding": "Harry puts in extra hours to understand the material. He is able to determine equivalences by systematically applying learned strategies, though relational algebra is still challenging, requiring more problem-solving practice.",
+        "s_id": 7
+      },
+      {
+        "name": "Isabel the Intuitive",
+        "understanding": "Isabel quickly understood the relational algebra aspects when they were explained conceptually. She intuits functional dependency equivalence but needs to improve her precision by practicing more formal steps.",
+        "s_id": 8
+      },
+      {
+        "name": "Jack the Juggler",
+        "understanding": "Jack balances understanding with numerous other commitments. He has a moderate understanding of equivalence in functional dependencies but often relies on memorization rather than conceptual understanding when working with relational algebra.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "33_77_78",
+    "L_full_text": "## Join\nWhen we want to retrieve data from more than one relation, we often need to use join operations.\n\n## Projection\nchoose certain attributes (i.e., columns).\n\n## Selection\nSelect operation chooses the subset of tuples from the relation that satisfies the given condition mentioned in the syntax of selection. The selection operation is also known as horizontal partitioning since it partitions the table or relation horizontally.",
+    "student_list": [
+      {
+        "name": "Adept Alex",
+        "understanding": "Alex has a strong grasp on the concepts of Join, Projection, and Selection. He can confidently explain how each operation plays a role in database queries and can write SQL queries involving complex join operations.",
+        "s_id": 0
+      },
+      {
+        "name": "Intermediate Irene",
+        "understanding": "Irene understands the basic concepts of Selection and Projection well. She knows how to choose specific columns using Projection and filter rows using Selection, but she needs more practice with the different types of Join operations.",
+        "s_id": 1
+      },
+      {
+        "name": "Novice Neil",
+        "understanding": "Neil has a limited understanding and only grasps the surface of the Selection operation. He struggles with the syntax and often confuses Selection with Projection. Joins are currently beyond his comprehension.",
+        "s_id": 2
+      },
+      {
+        "name": "Curious Clara",
+        "understanding": "Clara has a good understanding of Selection and Projection. She grasps how to retrieve specific data efficiently but is very curious about how Joins work. She is actively asking questions and practicing Joins to improve.",
+        "s_id": 3
+      },
+      {
+        "name": "Struggling Steve",
+        "understanding": "Steve finds all concepts challenging and often mixes up the terms Selection, Projection, and Join. He requires more focused support and instruction to understand the application and differences between these operations.",
+        "s_id": 4
+      },
+      {
+        "name": "Advanced Amy",
+        "understanding": "Amy has an advanced understanding of the course content. She is proficient in using all three operations and can optimize queries by selecting the best combinations of Join and Projection for efficiency.",
+        "s_id": 5
+      },
+      {
+        "name": "Beginner Ben",
+        "understanding": "Ben understands the concept of Projection, knowing how to select specific columns. He is still in the early stages of learning Selection and Join, needing clarification on how to choose tuples or combine tables.",
+        "s_id": 6
+      },
+      {
+        "name": "Practical Paula",
+        "understanding": "Paula has a practical understanding of Join operations due to frequent use in projects. Her grasp on Selection and Projection is solid, and she often uses them to manipulate datasets quickly and effectively.",
+        "s_id": 7
+      },
+      {
+        "name": "Theoretical Theo",
+        "understanding": "Theo understands the theoretical aspects of Selection, Projection, and Join deeply. He can explain the concepts and reasoning behind using these operations but struggles when applying them in practical scenarios.",
+        "s_id": 8
+      },
+      {
+        "name": "Gradual Gina",
+        "understanding": "Gina is progressively improving her understanding and can now effectively use Selection and Projection in queries. She is beginning to explore Join operations and incrementally practices them during study sessions.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "81_82_83",
+    "L_full_text": "## Access Control\nAccess control is done by creating user accounts and to control login process by the DBMS. So, that database access of sensitive data is possible only to those people (database users) who are allowed to access such data and to restrict access to unauthorized persons.\n\n## Discretionary access control (DAC)\nBased on the concept of access privileges for giving users such privileges. SQL support DAC; most commercial DBMSs also support DAC.\n\n## GRANT\nGRANT gives privileges to users.",
+    "student_list": [
+      {
+        "name": "Anna the Curious Newcomer",
+        "understanding": "Anna is new to database management and finds the concept of access control intriguing. She understands that access control involves creating user accounts to keep sensitive data secure, but she struggles to grasp how discretionary access control (DAC) ties into this process.",
+        "s_id": 0
+      },
+      {
+        "name": "Brandon the Intermediate",
+        "understanding": "Brandon has taken a few database courses before and understands the basics of access control. He can explain that DAC involves granting specific access privileges to users, but he hasn\u2019t yet mastered how SQL is used to implement these privileges in a commercial DBMS.",
+        "s_id": 1
+      },
+      {
+        "name": "Cara the Advanced Student",
+        "understanding": "Cara has a strong grasp of both access control and discretionary access control in databases. She understands how SQL commands, like GRANT, can allocate privileges and can provide examples of how commercial DBMS systems implement DAC to protect sensitive data.",
+        "s_id": 2
+      },
+      {
+        "name": "David the Struggler",
+        "understanding": "David has trouble understanding the lecture. He recalls that access control is important for database security but finds the distinction between general access control methods and DAC particularly confusing. He also struggles to understand how privileges are managed using GRANT.",
+        "s_id": 3
+      },
+      {
+        "name": "Elaine the Practical Learner",
+        "understanding": "Elaine grasps the theoretical concepts of access control and DAC but is particularly interested in how these concepts are applied in real-world settings. She is confident in her understanding of using GRANT to give privileges and is eager to see its implementation in different systems.",
+        "s_id": 4
+      },
+      {
+        "name": "Frank the Theoretical Enthusiast",
+        "understanding": "Frank enjoys the theoretical aspects of database security more than the practical ones. He has a solid understanding of DAC as a system of managing access through privileges but needs more practice in executing SQL commands like GRANT in a database management system.",
+        "s_id": 5
+      },
+      {
+        "name": "Gina the Visual Learner",
+        "understanding": "Gina finds visual aids helpful in understanding complex topics like access and discretionary access control. While she understands that GRANT is used to give privileges, she would benefit from visual demonstrations or diagrams to grasp implementations vividly.",
+        "s_id": 6
+      },
+      {
+        "name": "Henry the Methodical",
+        "understanding": "Henry approaches learning methodically and has built a strong foundational understanding of access control. He clearly understands how DAC differs from other forms of access control and can articulate the SQL commands involved, though he admits he needs more practice to become proficient.",
+        "s_id": 7
+      },
+      {
+        "name": "Isabel the Hands-On Learner",
+        "understanding": "Isabel learns best by doing. She grasps the basic idea of access control and the role of DAC in securing data, but needs hands-on practice with SQL commands, particularly GRANT, to deepen her understanding and build confidence in her ability to control access effectively.",
+        "s_id": 8
+      },
+      {
+        "name": "Jack the Curious Explorer",
+        "understanding": "Jack has a keen curiosity about database security. He understands the fundamental concepts of access control and DAC. He knows that SQL is used to manage privileges, and he is eager to explore the nuances of GRANT when time allows, paying particular attention to DAC\u2019s applications in various DBMSs.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "82_83",
+    "L_full_text": "## Discretionary access control (DAC)\nBased on the concept of access privileges for giving users such privileges. SQL support DAC; most commercial DBMSs also support DAC.\n\n## GRANT\nGRANT gives privileges to users.",
+    "student_list": [
+      {
+        "name": "Alice the Adept",
+        "understanding": "Alice has a firm grasp of discretionary access control (DAC) and SQL's role in implementing it. She understands how GRANT is used in SQL to assign access privileges to users and can explain the nuances of DAC within commercial DBMS systems.",
+        "s_id": 0
+      },
+      {
+        "name": "Bob the Beginner",
+        "understanding": "Bob is new to the concepts of DAC and SQL. He understands that GRANT is used to give privileges but struggles to understand how this ties into DAC or how it is applied within databases. He requires further examples and explanations.",
+        "s_id": 1
+      },
+      {
+        "name": "Cynthia the Curious",
+        "understanding": "Cynthia has an average understanding of DAC and its application through SQL. She is curious and asks many questions to understand how access privileges are assigned and the security implications of DAC.",
+        "s_id": 2
+      },
+      {
+        "name": "David the Distracted",
+        "understanding": "David has not paid much attention in class, resulting in a very basic understanding of DAC. He knows that GRANT exists within SQL but cannot recall how it is used to manage access control effectively.",
+        "s_id": 3
+      },
+      {
+        "name": "Elena the Enthusiast",
+        "understanding": "Elena is very interested in database security and quickly understands the concept of DAC. She knows how GRANT can be used to assign and manage access privileges and is aware of the role commercial DBMSs play in supporting DAC.",
+        "s_id": 4
+      },
+      {
+        "name": "Frank the Forgetful",
+        "understanding": "Frank has encountered DAC and GRANT before but struggles to retain information. His understanding is inconsistent; he sometimes remembers the details of how GRANT functions in SQL but often forgets the specifics of DAC.",
+        "s_id": 5
+      },
+      {
+        "name": "Gina the Grade Seeker",
+        "understanding": "Gina is motivated by her grades and works hard to memorize key concepts such as DAC and the use of GRANT in SQL. Her understanding is superficial, focusing more on memorization than deep comprehension.",
+        "s_id": 6
+      },
+      {
+        "name": "Henry the Hands-On Learner",
+        "understanding": "Henry understands theoretical concepts best through practical applications. He can explain and use GRANT in SQL effectively through practice exercises and has a moderate understanding of how DAC is implemented in real-world scenarios.",
+        "s_id": 7
+      },
+      {
+        "name": "Ivy the Inquisitive",
+        "understanding": "Ivy is inquisitive and seeks to relate the concepts of DAC and GRANT to other areas of her studies. She understands the core ideas and applies critical thinking to understand the broader implications on security and access management.",
+        "s_id": 8
+      },
+      {
+        "name": "Jack the Just Passing",
+        "understanding": "Jack is focused on getting just enough understanding to pass. He knows the minimum about DAC and GRANT to answer quiz questions but lacks a deeper understanding of the material and its application within DBMSs.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "95_99",
+    "L_full_text": "## Concurrent Transactions\nConcurrent transaction or execution includes multiple transactions which are executed concurrently or simultaneously in the system.\n\n## The Unrepeatable Read Problem\nThe unrepeatable problem occurs when two or more read operations of the same transaction read different values of the same variable.",
+    "student_list": [
+      {
+        "name": "Alice Adept",
+        "understanding": "Alice has a strong understanding of concurrent transactions and the unrepeatable read problem. She can explain how multiple transactions might interfere with each other and articulate the implications of unrepeatable reads in isolation levels.",
+        "s_id": 0
+      },
+      {
+        "name": "Bobby Basic",
+        "understanding": "Bobby has a fundamental grasp of concurrent transactions but struggles with the nuances of the unrepeatable read problem. He knows that multiple transactions can occur at once but can't fully explain how data anomalies might arise.",
+        "s_id": 1
+      },
+      {
+        "name": "Clara Clueless",
+        "understanding": "Clara finds the concepts of concurrent transactions and the unrepeatable read problem quite confusing. She often mixes up the terms and struggles to understand why it's a problem if read operations yield different results.",
+        "s_id": 2
+      },
+      {
+        "name": "Danny Diligent",
+        "understanding": "Danny has a good conceptual understanding of the topics. He has read additional resources and understands how database management systems handle concurrency but still hesitates over technical terminology.",
+        "s_id": 3
+      },
+      {
+        "name": "Ella Engaged",
+        "understanding": "Ella is curious and engaged. She has a moderate understanding of concurrent transactions and its complexities and can describe the unrepeatable read problem with examples, but sometimes needs help to detail technical solutions.",
+        "s_id": 4
+      },
+      {
+        "name": "Frank Forgetful",
+        "understanding": "Frank comprehended the lecture during the session but tends to forget details shortly after. He remembers that there's a problem with reads changing data but needs to refresh his memory frequently.",
+        "s_id": 5
+      },
+      {
+        "name": "Gina Genious",
+        "understanding": "Gina has an exceptional grasp of both concurrent transactions and the unrepeatable read problem. She can discuss transaction isolation levels and potential solutions to mitigate such issues in databases.",
+        "s_id": 6
+      },
+      {
+        "name": "Harry Hopeful",
+        "understanding": "Harry hopes to understand the material better in the future. Currently, he can recite basic definitions but struggles to apply the knowledge to practical scenarios or explain the implications of concurrent access.",
+        "s_id": 7
+      },
+      {
+        "name": "Iris Inquisitive",
+        "understanding": "Iris asks insightful questions and has a decent understanding of the topics. She is especially keen on understanding how theory translates into practical database management strategies.",
+        "s_id": 8
+      },
+      {
+        "name": "Jim Juggler",
+        "understanding": "Jim is managing to juggle various concepts, having a moderate understanding of concurrent transactions. He is aware of issues like unrepeatable reads but sometimes confuses them with other concurrency problems such as dirty reads.",
+        "s_id": 9
+      }
+    ]
+  },
+  {
+    "l_id": "95_100",
+    "L_full_text": "## Concurrent Transactions\nConcurrent transaction or execution includes multiple transactions which are executed concurrently or simultaneously in the system.\n\n## The Lost Update Problem\nIn the lost update problem, an update done to a data item by a transaction is lost as it is overwritten by the update done by another transaction.",
+    "student_list": [
+      {
+        "name": "Alice - The Enthusiastic Learner",
+        "understanding": "Alice has a strong grasp of the concepts of concurrent transactions and the lost update problem. She is able to explain how simultaneous transactions can lead to issues with data integrity and understands the necessity of mechanisms that ensure data consistency.",
+        "s_id": 0
+      },
+      {
+        "name": "Bob - The Curious Questioner",
+        "understanding": "Bob has a good understanding of concurrent transactions but is still puzzled about the lost update problem. He asks insightful questions about how different isolation levels in databases handle these issues and is keen to learn more about practical solutions.",
+        "s_id": 1
+      },
+      {
+        "name": "Charlie - The Average Student",
+        "understanding": "Charlie has a fair understanding of the topic. He knows the definition of concurrent transactions and recognizes the potential for lost updates, but struggles with applying this knowledge to real-world scenarios or identifying the problems in complex situations.",
+        "s_id": 2
+      },
+      {
+        "name": "Daisy - The Practical Thinker",
+        "understanding": "Daisy understands concurrent transactions well and can identify the lost update problem when she sees it in practice. She is interested in learning how these issues are tackled in commercial database systems using transaction isolation levels and locking mechanisms.",
+        "s_id": 3
+      },
+      {
+        "name": "Ethan - The Expert",
+        "understanding": "Ethan has an expert-level understanding of both concurrent transactions and the lost update problem. He can discuss at length about various concurrency control protocols, their pros and cons, and how they prevent issues like the lost update problem.",
+        "s_id": 4
+      },
+      {
+        "name": "Fiona - The Struggling Learner",
+        "understanding": "Fiona finds the concepts of concurrent transactions and the lost update problem challenging. She is able to follow along with examples but has trouble retaining the information or understanding the theoretical underpinnings without guidance.",
+        "s_id": 5
+      },
+      {
+        "name": "George - The Visual Learner",
+        "understanding": "George understands the basic concepts when diagrams or flow charts are used to illustrate concurrent transactions and lost updates. However, he struggles to keep up when the material is explained verbally or via text without visual aids.",
+        "s_id": 6
+      },
+      {
+        "name": "Hannah - The Reluctant Participant",
+        "understanding": "Hannah has minimal understanding of the topic, mainly because she isn\u2019t interested in computer science. She understands that concurrent transactions can cause problems, but she doesn\u2019t feel motivated to delve deeper into the material.",
+        "s_id": 7
+      },
+      {
+        "name": "Ian - The Analytical Mind",
+        "understanding": "Ian thoroughly understands both the theoretical and practical aspects of the lecture content. He often finds himself analyzing why certain transactions might conflict and enjoys discussing solutions to these problems, such as using timestamps or optimistic concurrency control.",
+        "s_id": 8
+      },
+      {
+        "name": "Jasmine - The Cautious Learner",
+        "understanding": "Jasmine is cautious about her understanding. She has a good grasp of concurrent transactions but is unsure about the broader implications and solutions of the lost update problem. She prefers to go over the material multiple times to ensure she understands every detail.",
+        "s_id": 9
+      }
+    ]
+  }
+]
