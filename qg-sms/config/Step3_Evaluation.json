@@ -1,9 +1,9 @@
 [
     {
         "prompt" : "Step3_Evaluation.txt",
-        "model_name" : "gpt-4o-mini",
+        "model_name" : "gpt-4o-2024-08-06",
         "openai_kwargs" : {
-            "model" : "gpt-4o-mini",
+            "model" : "gpt-4o-2024-08-06",
             "max_tokens" : 50,
             "temperature" : 0.0,
             "tokens_to_avoid" : ["Both", "Neither", "None", " Both", " Neither", "Either", "depends", "context", "It", "both", "Sorry"],
